@@ -3,7 +3,7 @@
  */
 const original = (folder, file) => ['Client Photos - Review', folder, file];
 module.exports = {
-  hero: ['src', 'hero-images', 'london-microphone-horizontal.png'],
+  hero: ['src', 'hero-images', 'london-microphone-t-stand.png'],
   production: original('02 - Productions', 'productions_hero.jpg'),
   events: original('06 - Event Locations', 'site_event_baalbek_concert.jpg'),
   'production-podcast': original('02 - Productions', 'productions_podcast_studio.jpg'),

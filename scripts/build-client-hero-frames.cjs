@@ -11,9 +11,9 @@ const root = path.resolve(__dirname, '..');
 const review = path.join(root, 'Client Photos - Review');
 const count = 145;
 const scenes = [
-  {file: photos.hero, focal: .57, mobileFocal: .51},
+  {file: photos.hero, focal: .57, mobileFocal: .49},
   {file: ['Client Photos - Review', '04 - Travel and Documentary', 'natgeo_qatar_desert.jpg'], focal: .57},
-  {file: ['src', 'hero-images', 'beirut-dinner-realistic-terrace.png'], focal: .78, mobileFocal: .59}
+  {file: ['src', 'hero-images', 'coastal-dinner-no-faces.png'], focal: .5, mobileFocal: .5}
 ];
 const name = i => `frame_${String(i + 1).padStart(4, '0')}.jpg`;
 const ease = t => { t = Math.min(1, Math.max(0, t)); return t * t * (3 - 2 * t); };
@@ -62,7 +62,7 @@ async function main() {
   const result = spawnSync(ffmpeg, ['-hide_banner', '-loglevel', 'error', '-framerate', '12',
     '-i', path.join(root, 'frames/frame_%04d.jpg'), '-frames:v', String(count),
     '-c:v', 'libx264', '-crf', '18', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-y',
-    path.join(review, 'Hero Animation - London Qatar Beirut.mp4')], {stdio: 'inherit'});
+    path.join(review, 'Hero Animation - London Qatar Coastal Dinner.mp4')], {stdio: 'inherit'});
   if (result.error) throw result.error;
   if (result.status !== 0) throw Error('Hero MP4 export failed');
   console.log('Exported 12-second hero preview MP4 to the client review folder.');
