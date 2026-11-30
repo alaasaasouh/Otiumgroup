@@ -3,7 +3,7 @@ body:has(.production-opening) .site-header { background: var(--dark); }
 .production-opening { display: grid; grid-template-columns: .85fr 1.35fr; gap: 6%; align-items: center; padding-top: 160px; padding-bottom: 48px; }
 .production-opening-copy h1 { font-size: clamp(48px, 5.3vw, 84px); line-height: 1.04; letter-spacing: -.055em; font-weight: 400; margin: 26px 0; }
 .production-opening-copy h1 em { font-family: var(--serif, 'Instrument Serif', serif); font-weight: 400; }
-.production-opening-copy .body-copy { font-size: 13px; max-width: 310px; }
+.production-opening-copy .body-copy { font-size: var(--text-body); max-width: 45ch; line-height: var(--reading-line); }
 .production-opening-copy .text-link { margin-top: 30px; }
 .production-gallery { min-height: 0; min-width: 0; }
 .production-gallery-window { position: relative; height: clamp(260px, 28vw, 420px); isolation: isolate; overflow: hidden; background: var(--dark); border-radius: 120px 3px 3px 3px; }
@@ -19,9 +19,9 @@ body:has(.production-opening) .site-header { background: var(--dark); }
 .production-gallery .slider-progress { flex: 1; background: #20231f20; }
 .production-gallery .slider-progress::after { background: var(--ink); }
 .production-gallery .circle-button { border-color: #20231f40; }
-.production-jumps { display: flex; align-items: center; gap: 36px; padding-block: 23px; border-top: 1px solid #20231f20; border-bottom: 1px solid #20231f20; font-size: 11px; }
+.production-jumps { display: flex; flex-wrap: wrap; align-items: center; gap: 24px 36px; padding-block: 23px; border-top: 1px solid #20231f20; border-bottom: 1px solid #20231f20; font-size: var(--text-label); }
 .production-jumps>span { margin-right: auto; color: var(--muted); }
-.production-jumps a { display: flex; align-items: center; gap: 15px; }
+.production-jumps a { display: flex; align-items: center; gap: 15px; min-height: 44px; }
 .production-jumps a:hover { color: #8b6a3d; }
 .production-intro { padding-block: 65px; }
 @media(max-width:800px) {
@@ -30,7 +30,7 @@ body:has(.production-opening) .site-header { background: var(--dark); }
   .production-opening-copy .body-copy { max-width: none; }
   .production-opening-copy .text-link { margin-top: 18px; }
   .production-gallery-window { height: clamp(240px,50vw,360px); border-top-left-radius: 80px; }
-  .production-jumps { gap: 20px; flex-wrap: wrap; font-size: 10px; }
+  .production-jumps { gap: 20px; }
   .production-jumps>span { width: 100%; }
   .production-jumps a { gap: 8px; }
 }

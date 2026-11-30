@@ -62,7 +62,7 @@ console.log('French and Arabic coverage verified for every static page string an
    await page.locator('.form-result a[download]').waitFor();
    const brief=await page.locator('.form-result a[download]').evaluate(async el=>(await fetch(el.href)).text());
    assert(brief.includes('Test Visitor')&&brief.includes('Original Company')&&brief.includes('The art of making things happen.'));
-   assert(brief.includes(language==='en'?'PROJECT INQUIRY':catalog['OTIUM GROUP — PROJECT INQUIRY'][language==='fr'?0:1]));
+   assert(brief.includes(language==='en'?'PROJECT INQUIRY':catalog['OTIUM NEXUS GROUP — PROJECT INQUIRY'][language==='fr'?0:1]));
    assert(brief.includes(language==='en'?'Events':catalog.Events[language==='fr'?0:1]));
    if(language!=='en'){
     await page.locator('[data-language-select]').first().selectOption('en');
@@ -90,7 +90,7 @@ console.log('French and Arabic coverage verified for every static page string an
   await restricted.addInitScript(()=>Object.defineProperty(window,'localStorage',{get(){throw new Error('Storage unavailable');}}));
   await restricted.goto(base+'about/?lang=ar');
   assert.equal(await restricted.locator('html').getAttribute('lang'),'ar');
-  await restricted.locator('.desktop-nav a').filter({hasText:'شركاتنا'}).click();
+  await restricted.locator('.desktop-nav a[href*="production/"]').click();
   assert.equal(await restricted.locator('html').getAttribute('lang'),'ar');
   await restricted.close();
   const disabled=await browser.newPage({reducedMotion:'reduce'});
@@ -103,7 +103,7 @@ console.log('French and Arabic coverage verified for every static page string an
    const page=await browser.newPage({reducedMotion:'reduce'});
    await page.goto(base+'production/?lang='+language);
    assert.equal(await page.locator('[data-filter="Documentary"]').count(),0);
-   await page.locator('[data-filter="Podcasts"]').click();
+   await page.locator('[data-filter="All"]').click();
    assert.equal(await page.locator('.portfolio-card:visible').count(),8);
    await page.locator('.portfolio-open').first().click();
    await page.waitForSelector('mux-player');

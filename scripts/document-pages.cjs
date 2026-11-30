@@ -6,7 +6,7 @@ module.exports = page => {
     page.description = copy.text(3);
     page.body = page.body.replace('The art of making<br><em>things happen.</em>','Global standards. <em>Local roots.</em>')
       .replace('class="hero-title"','class="hero-title" data-client-paragraph="2"')
-      .replace(/<p class="hero-description">[\s\S]*?<\/p>/,`<p class="hero-description" data-client-paragraph="3">${copy.esc(copy.text(3)).replace('the project takes us.', 'the\u00a0project\u00a0takes\u00a0us.')}</p>`)
+      .replace(/<p class="hero-description">[\s\S]*?<\/p>/,`<p class="hero-description" data-client-paragraph="3">${copy.esc(copy.text(3))}</p>`)
       .replace(/<p class="hero-geography">[\s\S]*?<\/p>/,`<p class="hero-geography">${copy.cities}</p>`);
   } else if (page.active === 'about') {
     page.title = 'About Us — Otium Nexus Group';

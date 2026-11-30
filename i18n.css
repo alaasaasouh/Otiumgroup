@@ -2,22 +2,25 @@
 @font-face{font-family:'Noto Sans Arabic';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/noto-sans-arabic.ttf) format('truetype')}
 .language-switch{display:inline-flex;align-items:center;flex-shrink:0}
 .language-switch[hidden]{display:none}
-.language-switch select{min-height:44px;max-width:110px;padding:8px 10px;border:1px solid #ffffff38;border-radius:3px;background:#252a29;color:#eeeae2;font:inherit;font-size:12px;cursor:pointer}
+.language-switch select{min-height:44px;max-width:110px;padding:8px 10px;border:1px solid #ffffff38;border-radius:3px;background:#252a29;color:#eeeae2;font:inherit;font-size:.875rem;cursor:pointer}
 .language-switch option{background:#252a29;color:#eeeae2}
 .site-header{gap:18px}
 .site-header .desktop-nav{margin-left:0}
 html[lang=fr] .heading,html[lang=fr] .page-intro h1{overflow-wrap:break-word}
 html[lang=fr] .hero-title{font-size:clamp(44px,6.5vw,92px)}
-html[lang=fr] .home-scroll .hero-title{font-size:clamp(13px,3.6vw,66px)}
-html[lang=ar] .home-scroll .hero-title{font-size:clamp(17px,4.6vw,82px);line-height:1.5;font-style:normal}
-html[lang=ar]{--sans:'Noto Sans Arabic',Tahoma,Arial,sans-serif;--serif:'Noto Sans Arabic',Tahoma,Arial,sans-serif;font-synthesis:none}
+html[lang=fr] .home-scroll .hero-title{font-size:clamp(2.25rem,5.5vw,5.5rem)}
+html[lang=ar] .home-scroll .hero-title{font-size:clamp(2.125rem,4.6vw,5.125rem);line-height:1.6;font-style:normal}
+html[lang=ar]{--display:'Noto Sans Arabic',Tahoma,Arial,sans-serif;--sans:var(--display);--serif:var(--display);--reading-line:1.9;font-synthesis:none}
 html[lang=ar] body{font-family:var(--sans);font-weight:400}
 html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3,html[lang=ar] p,html[lang=ar] a,html[lang=ar] button,html[lang=ar] label,html[lang=ar] span{letter-spacing:normal}
 html[lang=ar] em,html[lang=ar] .serif,html[lang=ar] .company-line{font-family:var(--sans);font-style:normal}
 html[lang=ar] .hero-title{font-size:clamp(42px,6.2vw,88px);line-height:1.5}
 html[lang=ar] .hero-title em{font-size:1em}
 html[lang=ar] .heading,html[lang=ar] .page-intro h1,html[lang=ar] .event-opening h1,html[lang=ar] .intro-inner h2{line-height:1.5}
-html[lang=ar] .body-copy,html[lang=ar] .brand-copy,html[lang=ar] .brand-accordions details p{line-height:1.75}
+html[lang=ar] .body-copy,html[lang=ar] .brand-copy,html[lang=ar] .brand-accordions details p,html[lang=ar] .hero-description{line-height:var(--reading-line)}
+html[lang=ar] .about-chapter h2,html[lang=ar] .format-card h3,html[lang=ar] .format-heading h2,html[lang=ar] .footer-cta h2{line-height:1.5}
+html[lang=ar] .cinema-fixed-title,html[lang=ar] .production-work-lead{line-height:1.5}
+html[lang=ar] .cinema-quote blockquote p{line-height:1.7}
 html[lang=ar] .brand,html[lang=ar] .intro-identity,html[lang=ar] .footer-wordmark{direction:ltr}
 html[lang=ar] .brand-name{font-family:'DM Sans',sans-serif;letter-spacing:.21em}
 html[lang=ar] .brand-name small{letter-spacing:.52em}
@@ -38,10 +41,10 @@ html[lang=ar] .company-line{font-size:23px}
 @media(max-width:800px){.site-header .language-switch{margin-inline-start:auto}.language-switch select{max-width:92px}.site-header{gap:12px}}
 @media(max-width:600px){
  .site-header .menu-label{display:none}.site-header .menu-toggle{padding:10px;min-width:44px;min-height:44px}
- .site-header .language-switch select{width:75px;padding:7px 3px;font-size:10px}.site-header{gap:8px}
- html[lang=fr] .home-scroll .hero-title{font-size:clamp(13px,3.6vw,66px)}
+ .site-header .language-switch select{width:92px;max-width:92px;padding:8px 6px;font-size:.875rem}.site-header{gap:8px}
+ html[lang=fr] .home-scroll .hero-title{font-size:clamp(2.25rem,8vw,3rem)}
  html[lang=fr] .hero .eyebrow{letter-spacing:.04em}
- html[lang=ar] .home-scroll .hero-title{font-size:clamp(17px,4.6vw,82px);line-height:1.5}
+ html[lang=ar] .home-scroll .hero-title{font-size:clamp(2.125rem,7.5vw,3rem);line-height:1.6}
  html[lang=ar] .page-intro h1{font-size:clamp(36px,9vw,60px)}
  html[lang=ar] .intro-inner h2{font-size:30px}
  html[dir=rtl] .cinema-copy{left:7%;right:7%}
@@ -52,3 +55,4 @@ html[lang=ar] .company-line{font-size:23px}
  html[lang=ar] .brand-band>.container,html[lang=fr] .brand-band>.container{flex-wrap:wrap}
  .footer-bottom{flex-wrap:wrap;row-gap:15px}
 }
+@media(max-width:360px){.site-header .brand-logo{width:112px}.site-header .language-switch select{width:84px;max-width:84px}.site-header{gap:6px}}

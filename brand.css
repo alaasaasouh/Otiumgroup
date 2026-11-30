@@ -197,7 +197,6 @@ body:has(.home-scroll) .hero-bottom { justify-content:flex-end; }
 
 /* Full client text: readable paragraphs and six cities. */
 .home-company-intro{margin-bottom:36px;max-width:1400px;text-align:center;font-family:var(--serif);font-size:clamp(22px,2.5vw,34px);line-height:1.5;color:#f3efe7}
-@media(min-width:801px){html[lang=en] .home-company-intro p{white-space:nowrap}}
 .hero-geography{max-width:40ch;line-height:1.8;text-wrap:balance}
 .story-sections p+p,.about-chapter-copy p+p,.production-purpose p+p{margin-top:12px}
 .story-sections section>div{min-width:0}
@@ -213,29 +212,83 @@ body:has(.home-scroll) .hero-bottom { justify-content:flex-end; }
 @media(max-width:800px){.home-company-intro{text-align:start}}
 @media(max-width:600px){.site-footer .footer-brand{flex-wrap:wrap}.site-footer .footer-brand p{max-width:100%}.hero-geography{font-size:8px;letter-spacing:.04em}}
 
-/* Shared reading rhythm and a single, continuous introduction inside the hero. */
-.desktop-nav a,.header-contact,.menu-toggle{font-size:14px}
-.body-copy,.brand-copy,.brand-accordions details p,.about-chapter-copy>p,.story-sections p,.event-types p{line-height:1.6}
-.brand-copy p+p{margin-top:12px}
-.about-chapter-copy .about-story-lead{line-height:1.3;margin-bottom:16px}
-.hero-geography{font-size:18px;line-height:1.5;max-width:none;letter-spacing:.02em;color:#f3efe7}
-.site-footer .footer-brand p,.contact-office-cities{font-size:16px;line-height:1.6}
-.site-footer .footer-brand p{max-width:none;white-space:nowrap;font-size:clamp(10px,2.6vw,16px)}
+/* Shared type scale and reading rhythm across every page. */
+:root{
+  --sans:var(--display);
+  --text-body:clamp(1rem,.95rem + .2vw,1.125rem);
+  --text-label:.875rem;
+  --reading-line:1.7;
+  --paragraph-gap:1em;
+}
+.desktop-nav a,.header-contact,.menu-toggle{font-size:var(--text-label)}
+.eyebrow,.page-intro .eyebrow,.footer-cta .eyebrow{font-size:var(--text-label);line-height:1.5;letter-spacing:.12em}
+.heading{line-height:1.12}
+.body-copy,.brand-copy,.brand-accordions details p,.about-chapter-copy>p,.story-sections p,
+.event-types p,.values-grid p,.page-intro .body-copy,.contact-aside .body-copy,.company-feature .body-copy{
+  font-size:var(--text-body);line-height:var(--reading-line);
+}
+.body-copy,.brand-copy,.about-chapter-copy,.brand-accordions details p,.document-format-additional{max-inline-size:62ch}
+.body-copy p+p,.brand-copy p+p,.story-sections p+p,.about-chapter-copy p+p,.production-purpose p+p{margin-top:var(--paragraph-gap)}
+.brand-copy .production-purpose{margin-top:2rem}
+.about-chapter-copy .about-story-lead{font-size:clamp(1.5rem,2.4vw,2.125rem);line-height:1.35;margin-bottom:1rem}
+.about-chapter h2{font-size:clamp(2.125rem,5.3vw,4.5rem);line-height:1.12}
+.about-chapter{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.brand-section-top,.brand-split{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.company-feature{grid-template-columns:repeat(2,minmax(0,1fr))}
+.company-feature h3{font-size:1.25rem;line-height:1.4}
+.page-intro h1{line-height:1.08}
+.brand-accordions summary{line-height:1.25}
+.brand-accordions details p{padding-top:1rem}
+.contact-office-heading{font-size:1rem;margin-top:1.75rem}
+.contact-office-cities,.contact-details{font-size:1rem;line-height:var(--reading-line)}
+.contact-office-cities{margin-top:.75rem}
+.contact-details a{overflow-wrap:anywhere;min-height:44px;padding-block:8px}
+.field label,.form-footer p,.form-notice,.form-result a,.form-result button{font-size:var(--text-label);line-height:1.6}
+.field input,.field select,.field textarea{font-size:1rem;line-height:1.6;min-height:48px}
+.field textarea{min-height:150px}
+.field label span{margin-inline-start:3px;margin-inline-end:0}
+.form-footer{flex-wrap:wrap;gap:20px}
+.form-footer p{max-width:28ch}
+.form-footer .pill,.text-link,.pill{font-size:var(--text-label);line-height:1.5;min-height:44px}
+.form-footer .pill{min-height:48px}
+.form-result p,.form-preview{font-size:1rem;line-height:var(--reading-line)}
+.form-preview{overflow-wrap:anywhere}
+.site-footer .footer-brand p{max-width:36ch;white-space:normal;font-size:1rem;line-height:var(--reading-line)}
+.site-footer .footer-nav h3{font-size:var(--text-label);line-height:1.5}
+.site-footer .footer-nav a{font-size:1rem;line-height:1.5;min-height:44px;padding-block:10px}
+.site-footer .footer-bottom{font-size:.8125rem;line-height:1.65}
+.site-footer .footer-middle{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.hero-geography{font-size:1rem;line-height:1.6;max-width:100%;letter-spacing:.01em;color:#f3efe7;text-wrap:balance}
 .home-scroll .group-hero{height:auto;min-height:max(640px,100svh)}
-.home-scroll .hero-content{display:grid;grid-template-columns:minmax(0,max-content);justify-content:center;align-content:center;min-height:inherit;width:100%;padding-block:140px 110px}
-.home-scroll .hero-title{margin:0 0 22px;font-family:var(--serif);font-style:italic;font-size:clamp(20px,7.2vw,110px);font-weight:400;line-height:1.15;white-space:nowrap;letter-spacing:-.04em;color:#e4d4b8}
+.home-scroll .hero-content{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;align-content:center;min-height:inherit;width:100%;padding-block:160px 130px}
+.home-scroll .hero-title{max-width:100%;margin:0 0 1.5rem;font-family:var(--serif);font-style:italic;font-size:clamp(2.5rem,7.2vw,6.875rem);font-weight:400;line-height:1.15;white-space:normal;letter-spacing:-.04em;color:#e4d4b8}
 .home-scroll .hero-title em{font:inherit;line-height:inherit;letter-spacing:inherit;color:inherit}
-.home-company-copy h2{font-size:clamp(32px,4.3vw,66px);line-height:1.1;letter-spacing:-.035em;text-wrap:balance}
-/* An independent reading width keeps desktop lines close to ten words. */
-.home-scroll .hero-description{width:37em;min-width:0;max-width:100%;justify-self:center;font-size:21px;line-height:1.55;color:#e5e1d8;text-align:justify;text-align-last:start;text-justify:inter-word;text-wrap:wrap;-webkit-hyphens:none;hyphens:none;word-break:normal;overflow-wrap:normal;word-spacing:normal;letter-spacing:normal}
-.home-scroll .hero-actions{margin-top:76px}
-.home-scroll .hero-actions .pill{font-size:14px}
+.home-scroll .hero-description{width:100%;min-width:0;max-width:62ch;font-size:clamp(1.0625rem,1rem + .3vw,1.3125rem);line-height:1.7;color:#e5e1d8;text-align:start;text-wrap:pretty;hyphens:none;word-break:normal;overflow-wrap:break-word;word-spacing:normal;letter-spacing:normal}
+.home-scroll .hero-actions{margin-top:2rem;flex-wrap:wrap}
+.home-scroll .hero-actions .pill{font-size:var(--text-label);min-height:48px;padding:14px 24px}
+.home-company-copy h2{font-size:clamp(2.125rem,4.3vw,4.125rem);line-height:1.15;letter-spacing:-.035em}
+.home-company-copy p{line-height:1.5}
+.home-company-card{min-width:0;min-height:360px}
+@media(max-width:800px){
+  .brand-section-top,.brand-split{grid-template-columns:1fr}
+  .about-chapter{grid-template-columns:1fr;gap:28px}
+  .about-chapter-copy{max-inline-size:65ch}
+  .contact-aside{display:block}
+}
 @media(max-width:600px){
-  .home-scroll .hero-content{padding-block:120px 105px}
-  .home-scroll .hero-title{margin-bottom:18px;font-size:clamp(24px,9.2vw,55px)}
-  .home-scroll .hero-description{font-size:19px}
-  .home-scroll .hero-actions{margin-top:68px}
-  .hero-geography{font-size:16px;letter-spacing:.01em;text-align:center}
+  .home-scroll .hero-content{padding-block:130px 125px}
+  .home-scroll .hero-title{font-size:clamp(2.5rem,9.2vw,3.4375rem);margin-bottom:1.25rem}
+  .home-scroll .hero-actions{margin-top:1.75rem}
+  .hero-geography{text-align:center}
   .home-scroll .hero-bottom{align-items:center}
-  .home-company-copy h2{font-size:clamp(30px,8vw,48px)}
+  .home-company-copy h2{font-size:clamp(2.125rem,8vw,3rem)}
+  .home-company-card{aspect-ratio:auto}
+  .company-feature{grid-template-columns:1fr}
+  .home-company-intro{font-size:clamp(1.5rem,5vw,2rem);line-height:1.5}
+  .site-footer .footer-middle{grid-template-columns:1fr}
+  .site-footer .footer-brand{display:block}
+  .site-footer .footer-brand p{margin-top:1.25rem}
+  .form-footer{align-items:start;flex-direction:column}
+  .form-footer p{max-width:none}
+  .form-footer .pill{width:100%;justify-content:center}
 }
