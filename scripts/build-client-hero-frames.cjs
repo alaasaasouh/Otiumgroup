@@ -5,20 +5,21 @@ const fs = require('node:fs/promises');
 const path = require('node:path');
 const {spawnSync} = require('node:child_process');
 const sharp = require('sharp');
+const photos = require('./client-photo-manifest.cjs');
 const ffmpeg = process.env.FFMPEG_PATH || require('@ffmpeg-installer/ffmpeg').path;
 const root = path.resolve(__dirname, '..');
 const review = path.join(root, 'Client Photos - Review');
 const count = 145;
 const scenes = [
-  {file: ['01 - Home and Cities', 'home_hero_1_london.jpg'], focal: .57},
-  {file: ['04 - Travel and Documentary', 'natgeo_qatar_desert.jpg'], focal: .57},
-  {file: ['01 - Home and Cities', 'home_hero_3_beirut.jpg'], focal: .78}
+  {file: photos.hero, focal: .57, mobileFocal: .51},
+  {file: ['Client Photos - Review', '04 - Travel and Documentary', 'natgeo_qatar_desert.jpg'], focal: .57},
+  {file: ['src', 'hero-images', 'beirut-dinner-realistic-terrace.png'], focal: .78, mobileFocal: .59}
 ];
 const name = i => `frame_${String(i + 1).padStart(4, '0')}.jpg`;
 const ease = t => { t = Math.min(1, Math.max(0, t)); return t * t * (3 - 2 * t); };
 async function main() {
   sharp.concurrency(2);
-  for (const scene of scenes) scene.source = await sharp(path.join(review, ...scene.file))
+  for (const scene of scenes) scene.source = await sharp(path.join(root, ...scene.file))
     .removeAlpha().raw().toBuffer({resolveWithObject: true});
   for (const folder of ['frames', 'frames/mobile']) {
     const backup = path.join(root, '_archive/client-photo-update-2026-11-17', folder);
@@ -38,7 +39,8 @@ async function main() {
       const aspect = width / height;
       const cropHeight = Math.floor(Math.min(info.height, info.width / aspect) / zoom);
       const cropWidth = Math.floor(cropHeight * aspect);
-      const left = Math.round((info.width - cropWidth) * scene.focal);
+      const focal = folder === 'frames/mobile' ? scene.mobileFocal ?? scene.focal : scene.focal;
+      const left = Math.round((info.width - cropWidth) * focal);
       const top = Math.round((info.height - cropHeight) * .5);
       return sharp(data, {raw: info}).extract({left, top, width: cropWidth, height: cropHeight})
         .resize(width, height).jpeg({quality: 80, mozjpeg: true}).toBuffer();

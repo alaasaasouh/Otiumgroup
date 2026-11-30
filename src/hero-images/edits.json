@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-30",
+  "mode": "built-in image_gen edit",
+  "clientOriginalsModified": false,
+  "notes": "The Beirut image is an illustrative retouch, not a documentary photograph of a named real restaurant.",
+  "edits": [
+    {
+      "scene": "London",
+      "original": "Client Photos - Review/01 - Home and Cities/home_hero_1_london.jpg",
+      "edited": "src/hero-images/london-microphone-horizontal.png",
+      "prompt": "Use case: precise-object-edit. Asset type: first full-width photographic hero scene on the Otium Nexus Group website. Image 1 is the edit target: the supplied photograph of Tower Bridge at blue hour with a camera operator on the right. Edit only the furry microphone and the attached dark boom/microphone pole resting on the equipment case in the lower foreground. Make this microphone and pole lie clearly horizontally from left to right, parallel to the bottom edge of the photograph, rather than sloping down diagonally. Keep the furry windscreen on the left end, the same believable size, on top of the same case, with a clean straight horizontal pole extending to the right; retain realistic weight, support, contact shadows, fur texture, and physically plausible professional sound equipment. Remove remnants of the previous diagonal pole and reconstruct only the tiny affected surrounding details. Preserve the cinema camera, tripod, operator, Tower Bridge, river, railings, cases, trees, lighting, perspective, dusk colors, and overall composition as closely as possible. Photorealistic targeted retouch, no redesign, no text or watermark. Preserve the original landscape 16:9 framing and resolution."
+    },
+    {
+      "scene": "Beirut",
+      "original": "Client Photos - Review/01 - Home and Cities/home_hero_3_beirut.jpg",
+      "edited": "src/hero-images/beirut-dinner-realistic-terrace.png",
+      "prompt": "Use case: precise-object-edit. Asset type: third full-width photographic hero scene for the Otium Nexus Group website. Image 1 is the edit target: the supplied dusk photograph of a large banquet beside Beirut's Raouche Rocks. The user says the available space is geographically and physically implausible. Rework ONLY the foreground dining area into a modest, physically believable private restaurant balcony/terrace overlooking the rocks. Remove the oversized long banquet and the impression of a huge open event platform or pavement magically extending over the sea. Instead show one small elegant six-person dinner table with white linen, a restrained number of flowers and protected candles, correctly scaled chairs, and two naturally posed staff preparing it. The entire dining setup must fit a clearly bounded, realistically narrow terrace attached to the existing building at the left, with visible solid floor support, a continuous waist-height dark metal safety railing separating the venue from the cliff, credible table-to-railing distance, and enough actual space for staff and chairs. Establish an unmistakable building-side private balcony, never a banquet on the public roadway, public promenade, cliff edge, or an invented giant platform. Preserve the recognizable Raouche rock formations, sea horizon, actual cliff and skyline arrangement from the input, sunset sky, dusk colors, general camera viewpoint, and intimate premium event mood as closely as possible. Keep the rocks large and visible in the right half for the existing phone crop. Photorealistic materials, plausible perspective and scale, natural architectural geometry and contact shadows. No new landmark buildings, no fantasy overwater deck, no impossible open expanse, no added words, logos, or watermark. Preserve the original wide 16:9 landscape composition. This is an illustrative retouch, not a depiction attributed to a named real restaurant.",
+      "visualResearch": [
+        "https://www.timeout.com/beirut/restaurants/bay-rock-cafe"
+      ]
+    }
+  ]
+}

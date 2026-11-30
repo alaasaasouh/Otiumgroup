@@ -23,6 +23,14 @@ HTTP-based checks require `npm run dev` in another terminal. Browser checks use 
 
 Media authoring helpers require the local source originals and optional Sharp/FFmpeg installations. Normal builds and runtime do not require those originals or media tools.
 
+The London and Beirut hero retouches are saved in `src/hero-images/`, with their
+prompts and source records in `edits.json`. The client originals remain unchanged.
+Run `node scripts/prepare-assets.cjs hero` to rebuild only the London fallback
+posters, then `node scripts/build-client-hero-frames.cjs` to rebuild the desktop
+and phone animation. Phone crops keep the microphone and the smaller dinner
+setup visible. Other image keys can also be passed to `prepare-assets.cjs`;
+omitting keys rebuilds all selected photos.
+
 `concept-content.cjs` is authoring-only input for the legacy layout stage. The final
 portfolio uses `data/portfolio.js`; concept data is excluded from deployment.
 The superseded About/story modules, original portal-frame extractor and obsolete

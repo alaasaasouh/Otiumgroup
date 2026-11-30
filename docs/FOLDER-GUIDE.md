@@ -12,7 +12,7 @@ Keep the published page and asset paths stable: both hosts use the same static w
 | `public/images/production/projects/` | Eight current Production posters; preserve this URL path |
 | `data/` | Runtime contact configuration, live portfolio and translations |
 | `js/` | Browser behavior and the committed generated player bundle/licenses |
-| `src/` | Editable React/Mux player source |
+| `src/` | Editable React/Mux player source and edited hero source images in `hero-images/` |
 | `scripts/` | Build, page authoring, media preparation, and checks; see its README |
 | `docs/` | Current editing and asset guides |
 | `docs/brand/` | Approved logo presentation, generation directions, hashes and verification logs |
