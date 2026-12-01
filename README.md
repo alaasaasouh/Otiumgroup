@@ -2,7 +2,7 @@
 
 Static HTML/CSS/JavaScript website with a lazy-loaded React/Mux video player for Production projects.
 
-Live: [Vercel](https://otiumgroup.vercel.app/) · [GitHub Pages](https://alaasaasouh.github.io/Otiumgroup/). Production deploys from `main`.
+Live: [Otium Group](https://www.otium.group/) · [Productions](https://otium.productions/) · [Events](https://www.otium.events/). The Vercel hostname and GitHub Pages remain available for backward compatibility. Production deploys from `main`.
 
 ## Local development
 

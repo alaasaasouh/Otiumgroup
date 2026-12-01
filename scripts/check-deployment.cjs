@@ -1,6 +1,7 @@
 const assert = require('node:assert/strict');
 const { chromium } = require('playwright-core');
-const sites = process.argv[2] ? [process.argv[2]] : ['https://otiumgroup.vercel.app/', 'https://alaasaasouh.github.io/Otiumgroup/'];
+const { domains } = require('./domain-routing.cjs');
+const sites = process.argv[2] ? [process.argv[2]] : [domains.group.origin + '/', 'https://otiumgroup.vercel.app/', 'https://alaasaasouh.github.io/Otiumgroup/'];
 (async () => {
   const browser = await chromium.launch({ channel: 'chrome', headless: true });
   try {

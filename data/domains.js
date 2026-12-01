@@ -1,11 +1,11 @@
-/* Shared by the browser and publishing tools. Change group.origin when the new
- * group domain is ready, then run npm run configure:domains and rebuild. */
+/* Shared by the browser and publishing tools. After changing a public origin,
+ * run npm run configure:domains and rebuild. Retain legacy hosts as aliases. */
 (function (root) {
   'use strict';
   const domains = {
     group: {
-      origin: 'https://otiumgroup.vercel.app',
-      hosts: ['otiumgroup.vercel.app'],
+      origin: 'https://www.otium.group',
+      hosts: ['otium.group', 'www.otium.group', 'otiumgroup.vercel.app'],
       page: ''
     },
     production: {

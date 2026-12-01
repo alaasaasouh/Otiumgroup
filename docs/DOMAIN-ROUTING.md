@@ -4,11 +4,11 @@ All pages remain in the same repository and Vercel project. No server framework 
 
 | Host | Root page | Canonical root |
 | --- | --- | --- |
-| `otiumgroup.vercel.app` | Group homepage | `https://otiumgroup.vercel.app/` |
+| `otium.group`, `www.otium.group`, `otiumgroup.vercel.app` | Group homepage | `https://www.otium.group/` |
 | `otium.productions`, `www.otium.productions` | Existing Production page | `https://otium.productions/` |
 | `otium.events`, `www.otium.events` | Existing Events page | `https://www.otium.events/` |
 
-The existing Vercel dashboard redirect from `otium.events` to `www.otium.events` remains responsible for that redirect. Application navigation intentionally links to `https://otium.events/`. The repository adds no redirects.
+The existing Vercel dashboard redirects from `otium.group` to `www.otium.group` and from `otium.events` to `www.otium.events` remain responsible for those redirects. Group navigation links directly to `https://www.otium.group/`. Events navigation retains its existing `https://otium.events/` destination. The repository adds no redirects.
 
 ## Configuration and generation
 
@@ -43,21 +43,21 @@ node scripts/serve.cjs
 
 In another terminal, run `npm run test:domains` and the existing asset, loading, navigation, client-content, translation, hero and portfolio checks. `node scripts/check-contact.cjs` intercepts every form delivery request; it sends no emails. `node scripts/check-production-opening.cjs` checks the division slideshows and format carousels.
 
-The domain test checks five isolated browser origins at desktop/mobile sizes in all three languages, domain roots and index aliases, existing page URLs, asset responses, domain-specific SEO, query and fragment retention, refreshes, menus, footer and company links, inquiry preselection, and no-JavaScript navigation. It initializes the lazy Mux player at the Production root. The existing portfolio suite separately checks actual remote Mux playback, which needs network access.
+The domain test checks seven isolated browser origins at desktop/mobile sizes in all three languages, domain roots and index aliases, existing page URLs, asset responses, domain-specific SEO, query and fragment retention, refreshes, menus, footer and company links, inquiry preselection, and no-JavaScript navigation. It initializes the lazy Mux player at the Production root. The existing portfolio suite separately checks actual remote Mux playback, which needs network access.
 
 Local tests forward each configured hostname to the preview with its original Host header. They model the committed routing rules and do not validate Vercel's implementation, DNS, HTTPS certificates, CDN behavior or dashboard redirects.
 
 ## After deployment
 
-Run `npm run test:domains:live` and `npm run test:deployment` after the approved push and completed Vercel deployment. The live domain suite uses the actual five origins without local interception and checks the existing Events 308 redirect. Also verify public sitemaps and actual media playback from the deployed custom domains. No DNS, mail or dashboard change is required by this implementation.
+Run `npm run test:domains:live` and `npm run test:deployment` after the approved push and completed Vercel deployment. The live domain suite uses the actual seven origins without local interception and checks both existing apex-to-www 308 redirects. Also verify public sitemaps and actual media playback from the deployed custom domains. No DNS, mail or dashboard change is required by this implementation.
 
-## Future group domain
+## Group domain and legacy hostname
 
-When the group domain transfer and hosting setup are complete, change only `group.origin` in `data/domains.js`, run `npm run configure:domains`, rebuild and test. The retained hostname entry recognizes old group links during normalization. The current work does not configure or connect the future domain.
+The official group origin is `https://www.otium.group`. Its apex variant and `otiumgroup.vercel.app` remain in `group.hosts`, preserving language propagation and recognition of old links. All three group hosts use the existing homepage through normal static lookup; no new group rewrite is needed. The legacy Vercel hostname keeps serving existing page paths, with canonical metadata and navigation pointing to the official domains. To change an origin later, update `data/domains.js`, run `npm run configure:domains`, rebuild and test.
 
-## Implementation review
+## Initial division-domain implementation review
 
-The local implementation contains 23 modified files and 9 new files. It has not been committed, pushed or deployed.
+The initial division-domain implementation was committed and pushed as `69c9238`. The following inventory and validation record describe that initial change, before the group-domain migration.
 
 | Area | Files |
 | --- | --- |

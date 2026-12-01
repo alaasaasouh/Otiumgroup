@@ -128,10 +128,11 @@ async function checkBrowser() {
             assert.equal(response.status(), 200);
             let redirects = 0;
             for (let request = response.request(); request.redirectedFrom(); request = request.redirectedFrom()) redirects++;
-            const eventsApex = live && key === 'events' && host === new URL(domains.events.origin).hostname;
-            assert.equal(redirects, eventsApex ? 1 : 0, 'Unexpected redirect chain on ' + host);
-            if (eventsApex) assert.equal((await response.request().redirectedFrom().response()).status(), 308);
-            assert.equal(new URL(page.url()).hostname, eventsApex ? new URL(canonicalOrigin(domain)).hostname : host);
+            const canonicalHost = new URL(canonicalOrigin(domain)).hostname;
+            const redirectedApex = live && canonicalHost.startsWith('www.') && host === canonicalHost.slice(4);
+            assert.equal(redirects, redirectedApex ? 1 : 0, 'Unexpected redirect chain on ' + host);
+            if (redirectedApex) assert.equal((await response.request().redirectedFrom().response()).status(), 308);
+            assert.equal(new URL(page.url()).hostname, redirectedApex ? canonicalHost : host);
             await ready(language);
             assert.equal(new URL(page.url()).pathname, '/');
             assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), canonicalOrigin(domain) + '/');
@@ -191,7 +192,7 @@ async function checkBrowser() {
       assert.equal(known.hash, '#capabilities');
       for (const id of ['external-test', 'port-test']) assert.equal(new URL(await page.locator('#' + id).getAttribute('href')).searchParams.get('lang'), null);
       await context.close();
-      console.log(width + 'px: all five browser origins, three languages/RTL, reloads, assets, cross-domain menus/footer/cards, inquiries and anchored links passed.');
+      console.log(width + 'px: all ' + configuredHosts.size + ' browser origins, three languages/RTL, reloads, assets, cross-domain menus/footer/cards, inquiries and anchored links passed.');
     }
     const plain = await browser.newContext({ javaScriptEnabled: false });
     if (!live) await mapDomainsToLocal(plain);
