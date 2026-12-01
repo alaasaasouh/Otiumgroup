@@ -8,13 +8,14 @@ const {chromium}=require('playwright-core');
    let mode='success',payload,requests=0;
    // Intercept every delivery request: these checks never send email.
    await page.route('https://formsubmit.co/**',async route=>{
+    assert.equal(route.request().url(),'https://formsubmit.co/ajax/info@otium.group');
     requests++;payload=route.request().postDataJSON();
     if(mode==='network')return route.abort();
     const body=mode==='activation'?{success:'false',message:'Please activate your form by confirming your email.'}:mode==='rejected'?{success:'false',message:'Unable to submit form.'}:{success:'true',message:'Form submitted successfully'};
     await route.fulfill({status:mode==='server'?500:200,contentType:'application/json',body:JSON.stringify(body)});
    });
    await page.goto('http://127.0.0.1:4173/contact/?lang='+lang);
-   assert.equal(await page.locator('[data-contact-details] a').first().getAttribute('href'),'mailto:asonyxmedia@gmail.com');
+   assert.equal(await page.locator('[data-contact-details] a').first().getAttribute('href'),'mailto:info@otium.group');
    await page.locator('[type=submit]').click();assert.equal(requests,0);
    for(mode of ['activation','rejected','server','network','success']){
     await page.locator('#name').fill('Contact Verification');
@@ -31,7 +32,7 @@ const {chromium}=require('playwright-core');
     const heading=mode==='success'?'Your inquiry is on its way.':mode==='activation'?'Email delivery is being activated.':'Let’s try that again.';
     assert.equal(await page.locator('.form-result h3').textContent(),await page.evaluate(s=>OtiumI18n.t(s),heading));
     if(mode==='success')assert.equal(await page.locator('#name').inputValue(),'');
-    else{assert.equal(await page.locator('#name').inputValue(),'Contact Verification');assert.equal(await page.locator('.form-result a').getAttribute('href'),'mailto:asonyxmedia@gmail.com');}
+    else{assert.equal(await page.locator('#name').inputValue(),'Contact Verification');assert.equal(await page.locator('.form-result a').getAttribute('href'),'mailto:info@otium.group');}
    }
    await page.close();console.log(lang+': validation, delivery payload, activation, rejection, network/server errors and success passed (no emails sent).');
   }

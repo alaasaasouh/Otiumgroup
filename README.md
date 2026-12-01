@@ -35,7 +35,7 @@ Use `npm run test:client-content` to verify every document paragraph and the Our
 Story dialog in all languages. Use `npm run test:navigation` to follow homepage
 company cards and navigation links on desktop and mobile in all three languages.
 
-English, professional French, and Modern Standard Arabic are available across the site, with saved language selection and Arabic right-to-left layouts. See the [translation and rollback guide](docs/TRANSLATIONS.md). The contact form is configured to send inquiries to asonyxmedia@gmail.com through FormSubmit; recipient activation is required. See [contact setup](docs/CONTACT.md).
+English, professional French, and Modern Standard Arabic are available across the site, with saved language selection and Arabic right-to-left layouts. See the [translation and rollback guide](docs/TRANSLATIONS.md). The contact form is configured to send inquiries to info@otium.group through FormSubmit; the new recipient must be activated after deployment. Sending replies from this address requires access to its mailbox. See [contact setup](docs/CONTACT.md).
 
 ## Checks
 
