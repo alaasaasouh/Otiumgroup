@@ -9,7 +9,8 @@ Run scripts from the repository root. Keeping these helpers together preserves t
 | Production player and portfolio build | `build-player.cjs`, `build-production.cjs` (`npm run build`) |
 | Vercel output | `build-site.cjs` (`npm run build:vercel` builds and stages the complete site) |
 | Page authoring | `render-pages.cjs`, `client-pages.cjs`, `home-intro-markup.cjs`, `production-portfolio.cjs`, `portfolio-component.cjs` |
-| Hosting metadata | `configure-domain.cjs` |
+| Domain routing, navigation and hosting metadata | `domain-routing.cjs`, `configure-domain.cjs` (`npm run configure:domains`); configuration in `data/domains.js` |
+| Domain routing and cross-domain language checks | `check-domains.cjs` (`npm run test:domains`, or `npm run test:domains:live` after deployment); `domain-test-utils.cjs` maps browser origins to local output |
 | Localization markup and checks | `localization-markup.cjs`, `check-translations.cjs` (`npm run test:i18n`) |
 | Current assets and fonts | `prepare-assets.cjs`, `prepare-fonts.cjs` |
 | Current homepage photo animation | `build-client-hero-frames.cjs` |
@@ -20,6 +21,8 @@ Run scripts from the repository root. Keeping these helpers together preserves t
 | Live deployments | `check-deployment.cjs` (`npm run test:deployment`); optional URL argument checks one host |
 
 HTTP-based checks require `npm run dev` in another terminal. Browser checks use Playwright Core and installed Chrome. Screenshots and reports go to ignored `preview/`.
+
+To test production output, build first, then launch `serve.cjs` with `SITE_DIRECTORY=dist`. The preview applies the project's hostname rules before static files. Domain tests retain real HTTPS browser origins while forwarding requests locally; they do not contact the production domains. TLS, Vercel routing and the existing Events redirect require live deployment checks. See [domain routing](../docs/DOMAIN-ROUTING.md).
 
 Media authoring helpers require the local source originals and optional Sharp/FFmpeg installations. Normal builds and runtime do not require those originals or media tools.
 

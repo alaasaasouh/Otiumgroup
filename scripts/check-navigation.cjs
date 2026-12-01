@@ -1,5 +1,7 @@
 const assert = require('node:assert/strict');
 const {chromium} = require(process.env.PLAYWRIGHT_PATH || 'playwright-core');
+const {domains} = require('./domain-routing.cjs');
+const {mapDomainsToLocal,isHomeUrl,configuredHosts,requestSite} = require('./domain-test-utils.cjs');
 const base = process.env.TEST_BASE_URL || 'http://127.0.0.1:4173/';
 const routes = ['', 'about/', 'divisions/', 'production/', 'events/', 'contact/'];
 
@@ -10,6 +12,7 @@ const routes = ['', 'about/', 'divisions/', 'production/', 'events/', 'contact/'
     for (const language of ['en', 'fr', 'ar']) {
       for (const width of [1440, 390]) {
         const context = await browser.newContext({viewport:{width,height:900}, reducedMotion:'reduce', hasTouch:width===390});
+        await mapDomainsToLocal(context);
         const page = await context.newPage();
         page.on('pageerror', error => errors.push(error.message));
         async function enterHome() {
@@ -19,7 +22,7 @@ const routes = ['', 'about/', 'divisions/', 'production/', 'events/', 'contact/'
         async function checkDestination(expected) {
           await page.waitForURL(expected,{timeout:5000,waitUntil:'domcontentloaded'});
           await page.waitForLoadState('domcontentloaded');
-          if (new URL(expected).pathname === new URL('index.html',base).pathname) {
+          if (isHomeUrl(expected,base)) {
             await page.locator(`[data-language="${language}"]`).click();
           }
           assert.equal(await page.locator('html').getAttribute('lang'), language);
@@ -33,7 +36,8 @@ const routes = ['', 'about/', 'divisions/', 'production/', 'events/', 'contact/'
             await enterHome();
             const card = page.locator('.home-company-card--'+kind);
             const expected = new URL(await card.getAttribute('href'),page.url()).href;
-            assert.equal(new URL(expected).pathname, new URL(kind+'/index.html',base).pathname);
+            assert.equal(new URL(expected).origin, domains[kind].origin);
+            assert.equal(new URL(expected).pathname, '/');
             assert.equal(new URL(expected).searchParams.get('lang'), language);
             if (method==='keyboard') { await card.focus(); await page.keyboard.press('Enter'); }
             else if (method==='tap') await card.locator('h2').tap();
@@ -100,10 +104,10 @@ const routes = ['', 'about/', 'divisions/', 'production/', 'events/', 'contact/'
                 continue;
               }
               const url = new URL(link.url);
-              if (url.origin!==new URL(base).origin) continue;
+              if (url.origin!==new URL(base).origin && !configuredHosts.has(url.hostname)) continue;
               assert.equal(url.searchParams.get('lang'),language,route+' loses selected language');
               if (!checked.has(url.href)) {
-                const response = await context.request.get(url.href);
+                const response = await requestSite(context,url.href);
                 assert.equal(response.status(),200,'Broken link: '+url.href);
                 await response.dispose();
                 checked.add(url.href);
@@ -116,10 +120,12 @@ const routes = ['', 'about/', 'divisions/', 'production/', 'events/', 'contact/'
       }
     }
     const plain = await browser.newPage({javaScriptEnabled:false});
+    await mapDomainsToLocal(plain.context());
     for (const kind of ['production','events']) {
       await plain.goto(base);
       await plain.locator('.home-company-card--'+kind).click();
-      assert.equal(new URL(plain.url()).pathname,new URL(kind+'/index.html',base).pathname);
+      assert.equal(new URL(plain.url()).origin,domains[kind].origin);
+      assert.equal(new URL(plain.url()).pathname,'/');
       assert(await plain.locator('h1').isVisible());
     }
     await plain.close();

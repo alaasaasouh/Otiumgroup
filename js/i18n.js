@@ -9,6 +9,9 @@
   const sources=new WeakMap();
   const attributes=new WeakMap();
   const linkSources=new WeakMap();
+  const domainOrigins=new Set(Object.values(window.OTIUM_DOMAINS||{}).flatMap(domain=>[
+    domain.origin,domain.canonicalOrigin,...(domain.hosts||[]).map(host=>'https://'+host)
+  ]).filter(Boolean));
   const ignored='script,style,noscript,textarea,pre,.brand-name,.footer-wordmark,[data-i18n-ignore]';
   const attributeNames=['alt','title','placeholder','aria-label','aria-valuetext'];
   let language='en';
@@ -58,7 +61,9 @@
     const previous=linkSources.get(element);
     const source=previous&&raw===previous.rendered?previous.source:raw;
     let url;try{url=new URL(source,location.href);}catch{return;}
-    if(url.origin!==siteRoot.origin||!url.pathname.startsWith(siteRoot.pathname)||!/(?:\.html|\/)$/i.test(url.pathname))return;
+    const withinSiteRoot=url.origin===siteRoot.origin&&url.pathname.startsWith(siteRoot.pathname);
+    const configuredDomain=url.protocol==='https:'&&domainOrigins.has(url.origin);
+    if((!withinSiteRoot&&!configuredDomain)||!/(?:\.html|\/)$/i.test(url.pathname))return;
     url.searchParams.set('lang',language);
     const rendered=url.href;
     if(raw!==rendered)element.setAttribute('href',rendered);

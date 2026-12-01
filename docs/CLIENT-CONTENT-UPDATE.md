@@ -72,7 +72,7 @@ Regenerate after editing:
 
 ```powershell
 node scripts/render-pages.cjs
-node scripts/configure-domain.cjs https://alaasaasouh.github.io/Otiumgroup/
+npm run configure:domains
 node scripts/sync-client-translations.cjs
 ```
 

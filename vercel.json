@@ -3,5 +3,90 @@
   "framework": null,
   "installCommand": "npm ci",
   "buildCommand": "npm run build:vercel",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "routes": [
+    {
+      "src": "^/(?:index\\.html)?$",
+      "has": [
+        {
+          "type": "host",
+          "value": "^otium\\.productions$"
+        }
+      ],
+      "dest": "/production/index.html"
+    },
+    {
+      "src": "^/(sitemap\\.xml|robots\\.txt)$",
+      "has": [
+        {
+          "type": "host",
+          "value": "^otium\\.productions$"
+        }
+      ],
+      "dest": "/seo/production/$1"
+    },
+    {
+      "src": "^/(?:index\\.html)?$",
+      "has": [
+        {
+          "type": "host",
+          "value": "^www\\.otium\\.productions$"
+        }
+      ],
+      "dest": "/production/index.html"
+    },
+    {
+      "src": "^/(sitemap\\.xml|robots\\.txt)$",
+      "has": [
+        {
+          "type": "host",
+          "value": "^www\\.otium\\.productions$"
+        }
+      ],
+      "dest": "/seo/production/$1"
+    },
+    {
+      "src": "^/(?:index\\.html)?$",
+      "has": [
+        {
+          "type": "host",
+          "value": "^otium\\.events$"
+        }
+      ],
+      "dest": "/events/index.html"
+    },
+    {
+      "src": "^/(sitemap\\.xml|robots\\.txt)$",
+      "has": [
+        {
+          "type": "host",
+          "value": "^otium\\.events$"
+        }
+      ],
+      "dest": "/seo/events/$1"
+    },
+    {
+      "src": "^/(?:index\\.html)?$",
+      "has": [
+        {
+          "type": "host",
+          "value": "^www\\.otium\\.events$"
+        }
+      ],
+      "dest": "/events/index.html"
+    },
+    {
+      "src": "^/(sitemap\\.xml|robots\\.txt)$",
+      "has": [
+        {
+          "type": "host",
+          "value": "^www\\.otium\\.events$"
+        }
+      ],
+      "dest": "/seo/events/$1"
+    },
+    {
+      "handle": "filesystem"
+    }
+  ]
 }

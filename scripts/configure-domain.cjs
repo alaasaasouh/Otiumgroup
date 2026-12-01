@@ -1,4 +1,5 @@
-/* Optional publishing utility: node scripts/configure-domain.cjs https://your-domain.com/
+/* Multi-domain publishing: npm run configure:domains (uses data/domains.js).
+ * Legacy single-site utility: node scripts/configure-domain.cjs https://your-domain.com/
  * Also accepts a deployment subdirectory, such as https://name.github.io/otium/.
  * Run after render-pages.cjs, once the actual public address is known.
  */
@@ -6,6 +7,10 @@ const fs=require('node:fs');
 const path=require('node:path');
 const root=path.resolve(__dirname,'..');
 const input=process.argv[2];
+if (!input) {
+  require('./domain-routing.cjs').configure();
+  return;
+}
 let base;
 try { base=new URL(input); if(base.protocol!=='https:' || base.search || base.hash || base.username || base.password) throw new Error(); }
 catch { console.error('Supply the approved HTTPS website address, including any deployment subdirectory.'); process.exit(1); }

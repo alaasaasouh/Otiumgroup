@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://alaasaasouh.github.io/Otiumgroup/</loc></url>
-  <url><loc>https://alaasaasouh.github.io/Otiumgroup/about/</loc></url>
-  <url><loc>https://alaasaasouh.github.io/Otiumgroup/divisions/</loc></url>
-  <url><loc>https://alaasaasouh.github.io/Otiumgroup/production/</loc></url>
-  <url><loc>https://alaasaasouh.github.io/Otiumgroup/events/</loc></url>
-  <url><loc>https://alaasaasouh.github.io/Otiumgroup/contact/</loc></url>
+  <url><loc>https://otiumgroup.vercel.app/</loc></url>
+  <url><loc>https://otiumgroup.vercel.app/about/</loc></url>
+  <url><loc>https://otiumgroup.vercel.app/divisions/</loc></url>
+  <url><loc>https://otiumgroup.vercel.app/contact/</loc></url>
 </urlset>

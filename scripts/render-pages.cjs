@@ -138,6 +138,7 @@ for (const page of pages) {
   html = html.replaceAll('Otium Group', 'Otium Nexus Group')
     .replaceAll('London · Doha · Beirut', require('./document-content.cjs').cities);
   html = require('./localization-markup.cjs')(html,page.base||'');
+  html = require('./domain-routing.cjs').withDomains(html,page.file);
   fs.writeFileSync(path.join(root,page.file),html);
   console.log(`Wrote ${page.file}`);
 }

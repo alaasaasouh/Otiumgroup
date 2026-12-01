@@ -5,6 +5,7 @@ const path = require('node:path');
 const crypto = require('node:crypto');
 const vm = require('node:vm');
 const {chromium} = require('playwright-core');
+const {domains} = require('./domain-routing.cjs');
 const root = path.resolve(__dirname,'..');
 const source = require('./client-content.json');
 const fr = require('./client-content.fr.json');
@@ -138,7 +139,7 @@ console.log('All generated page strings have French and Arabic translations.');
     }
     const plain = await browser.newPage({javaScriptEnabled:false});
     await plain.goto(base);
-    for (const kind of ['production','events']) assert.equal(await plain.locator(`.home-company-card--${kind}`).getAttribute('href'),`${kind}/index.html`);
+    for (const kind of ['production','events']) assert.equal(await plain.locator(`.home-company-card--${kind}`).getAttribute('href'),domains[kind].origin+'/');
     await plain.close();
     assert.deepEqual(errors,[]);
     const special = [

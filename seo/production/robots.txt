@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://otium.productions/sitemap.xml

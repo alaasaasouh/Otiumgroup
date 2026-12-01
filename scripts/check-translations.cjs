@@ -2,6 +2,8 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const vm=require('node:vm');
 const {chromium}=require('playwright-core');
+const {domains}=require('./domain-routing.cjs');
+const {mapDomainsToLocal,configuredHosts}=require('./domain-test-utils.cjs');
 const base=process.env.TEST_BASE_URL||'http://127.0.0.1:4173/';
 const routes=['','about/','divisions/','production/','events/','contact/'];
 const scope={window:{}};
@@ -38,7 +40,7 @@ console.log('French and Arabic coverage verified for every static page string an
      const controls=await page.locator('.site-header').evaluate(el=>[...el.querySelectorAll('.brand,.language-switch,.menu-toggle,.desktop-nav,.header-contact')].filter(n=>n.getBoundingClientRect().width&&getComputedStyle(n).display!=='none').map(n=>{const r=n.getBoundingClientRect();return{left:r.left,right:r.right}}).sort((a,b)=>a.left-b.left));
      for(let i=1;i<controls.length;i++)assert(controls[i].left>=controls[i-1].right-1,language+' '+route+' header overlaps at '+width);
     }
-    const links=await page.locator('a[href]').evaluateAll(items=>items.filter(a=>!a.getAttribute('href').startsWith('#')&&a.origin===location.origin&&/\.html$|\/$/.test(a.pathname)).map(a=>a.href));
+    const links=await page.locator('a[href]').evaluateAll((items,hosts)=>items.filter(a=>!a.getAttribute('href').startsWith('#')&&(a.origin===location.origin||hosts.includes(a.hostname))&&/\.html$|\/$/.test(a.pathname)).map(a=>a.href),[...configuredHosts]);
     assert(links.every(href=>new URL(href).searchParams.get('lang')===language),'Language must follow internal navigation');
     if(language!=='en'&&['','about/','contact/','production/'].includes(route)){
      await page.setViewportSize({width:390,height:844});
@@ -87,10 +89,14 @@ console.log('French and Arabic coverage verified for every static page string an
   await animated.reload();assert.equal(await animated.locator('html').getAttribute('lang'),'fr');
   await animated.close();
   const restricted=await browser.newPage({reducedMotion:'reduce'});
+  await mapDomainsToLocal(restricted.context());
   await restricted.addInitScript(()=>Object.defineProperty(window,'localStorage',{get(){throw new Error('Storage unavailable');}}));
   await restricted.goto(base+'about/?lang=ar');
   assert.equal(await restricted.locator('html').getAttribute('lang'),'ar');
-  await restricted.locator('.desktop-nav a[href*="production/"]').click();
+  const productionLink=restricted.locator('.desktop-nav a[href^="'+domains.production.origin+'/"]');
+  assert.equal(new URL(await productionLink.getAttribute('href')).searchParams.get('lang'),'ar');
+  await productionLink.click();
+  await restricted.waitForLoadState('domcontentloaded');
   assert.equal(await restricted.locator('html').getAttribute('lang'),'ar');
   await restricted.close();
   const disabled=await browser.newPage({reducedMotion:'reduce'});

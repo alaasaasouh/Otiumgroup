@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://alaasaasouh.github.io/Otiumgroup/sitemap.xml
+Sitemap: https://otiumgroup.vercel.app/sitemap.xml

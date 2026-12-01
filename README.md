@@ -26,7 +26,7 @@ client files are preserved; see the [folder guide](docs/FOLDER-GUIDE.md).
 | Shared and page styling | Root CSS files |
 | Video player source | `src/otium-video-player.jsx` |
 
-Run `npm run build` after editing the player or Production portfolio. For page-copy changes, run `node scripts/render-pages.cjs` (optionally `--home-only` or `--production-only`), then restore deployment metadata with `node scripts/configure-domain.cjs https://alaasaasouh.github.io/Otiumgroup/`.
+Run `npm run build` after editing the player or Production portfolio. For page-copy changes, run `node scripts/render-pages.cjs` (optionally `--home-only` or `--production-only`), then run `npm run configure:domains` to refresh navigation, canonical URLs and sitemaps using `data/domains.js`.
 
 The complete client Word document is mapped to the site in
 [the content update guide](docs/CLIENT-CONTENT-UPDATE.md). After changing its French
@@ -46,6 +46,8 @@ With the local server running: `npm run test:assets`, `npm run test:loading`, `n
 GitHub Pages serves the committed root files. Keep `index.html`, `.nojekyll`, the generated player, and all animation frames in their existing paths.
 
 Vercel runs `npm run build:vercel` and publishes `dist/`. Its output must not be `public/`: that folder contains Production posters only. The staging script keeps development tools, documentation, originals, and dependencies out of the Vercel output.
+
+Domain configuration lives in `data/domains.js`. Vercel serves the Production and Events pages at their custom domain roots using host rules before filesystem lookup, while all existing page paths remain available. Navigation carries the selected language between domains. The Events canonical uses `www` to match its existing dashboard redirect. See [domain routing](docs/DOMAIN-ROUTING.md) for local checks, deployment checks and the future group-domain change.
 
 `dist/` and `preview/` are generated and ignored. Original media, superseded assets, and the presentation are kept in the local-only `_archive/`; back that folder up separately. Do not manually upload ignored folders.
 
