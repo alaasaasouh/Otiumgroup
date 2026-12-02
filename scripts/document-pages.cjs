@@ -2,18 +2,18 @@
 const copy = require('./document-content.cjs');
 module.exports = page => {
   if (page.active === 'home') {
-    page.title = 'Otium International Group — Global standards. Local roots.';
+    page.title = 'Otium Group International — Global standards. Local roots.';
     page.description = copy.text(3);
     page.body = page.body.replace('The art of making<br><em>things happen.</em>','Global standards. <em>Local roots.</em>')
       .replace('class="hero-title"','class="hero-title" data-client-paragraph="2"')
       .replace(/<p class="hero-description">[\s\S]*?<\/p>/,`<p class="hero-description" data-client-paragraph="3">${copy.esc(copy.text(3))}</p>`)
       .replace(/<p class="hero-geography">[\s\S]*?<\/p>/,`<p class="hero-geography">${copy.cities}</p>`);
   } else if (page.active === 'about') {
-    page.title = 'About Us — Otium International Group';
+    page.title = 'About Us — Otium Group International';
     page.description = copy.text(7);
     page.body = copy.aboutPage();
   } else if (page.active === 'production') {
-    page.title = 'Otium Productions — Otium International Group';
+    page.title = 'Otium Productions — Otium Group International';
     page.description = copy.text(28);
     const navEnd = page.body.indexOf('</nav>') + 6;
     const workStart = page.body.indexOf('<section class="work-section');
@@ -34,12 +34,12 @@ module.exports = page => {
     page.body = page.body.replace('<p class="cinema-fixed-title">','<p class="cinema-fixed-title" data-client-paragraph="48">')
       .replace('<h2>Every occasion,','<h2 data-client-paragraph="49">Every occasion,');
   } else if (page.active === 'divisions') {
-    page.title = 'Our Companies — Otium International Group';
+    page.title = 'Our Companies — Otium Group International';
     page.body = page.body.replace('Independent disciplines, brought together through creative thinking and hands-on execution.',`<span data-client-paragraph="24">${copy.esc(copy.text(24))}</span>`);
   } else if (page.active === 'contact') {
-    page.title = 'Contact — Otium International Group';
-    page.description = 'Contact Otium International Group for productions and events. London headquarters, with offices in Amman, Beirut, Cairo, Doha and Riyadh.';
-    page.body = page.body.replace('alt="Otium Group — people, ideas, businesses, a brighter tomorrow"','alt="Otium International Group"')
+    page.title = 'Contact — Otium Group International';
+    page.description = 'Contact Otium Group International for productions and events. London headquarters, with offices in Amman, Beirut, Cairo, Doha and Riyadh.';
+    page.body = page.body.replace('alt="Otium Group — people, ideas, businesses, a brighter tomorrow"','alt="Otium Group International"')
       .replace('<div class="contact-details" data-contact-details></div>',`<p class="contact-office-heading">London headquarters</p><p class="contact-office-cities">${copy.cities}</p><div class="contact-details" data-contact-details></div>`);
   }
 };

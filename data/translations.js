@@ -1524,12 +1524,12 @@ window.OTIUM_TRANSLATIONS = {
     "LinkedIn",
     "لينكدإن"
   ],
-  "Otium International Group": [
-    "Otium International Group",
+  "Otium Group International": [
+    "Otium Group International",
     "مجموعة أوتيوم الدولية"
   ],
-  "Otium International Group home": [
-    "Accueil Otium International Group",
+  "Otium Group International home": [
+    "Accueil Otium Group International",
     "الصفحة الرئيسية لمجموعة أوتيوم الدولية"
   ],
   "A group bringing together productions and events. London, Doha, Beirut.": [
@@ -1620,24 +1620,24 @@ window.OTIUM_TRANSLATIONS = {
     "Notre histoire, notre mission et notre vision. Découvrez les idées et les personnes qui font vivre les productions et les événements Otium.",
     "قصتنا ومهمتنا ورؤيتنا. اكتشفوا الأفكار والأشخاص وراء إنتاجات أوتيوم وفعالياتها."
   ],
-  "Otium International Group: Homepage": [
-    "Otium International Group : page d’accueil",
+  "Otium Group International: Homepage": [
+    "Otium Group International : page d’accueil",
     "مجموعة أوتيوم الدولية: الصفحة الرئيسية"
   ],
   "Global standards. Local roots.": [
     "Des standards internationaux. Des racines locales.",
     "معايير عالمية. جذور محلية."
   ],
-  "Otium International Group is an international conglomerate headquartered in London, with offices in Amman, Beirut, Cairo, Doha and Riyadh. Through Otium Productions and Otium Events, our multinational, multidisciplinary team and local partners deliver to uncompromising international standards, wherever in the world the project takes us.": [
-    "Otium International Group est un conglomérat international dont le siège se trouve à Londres, avec des bureaux à Amman, Beyrouth, Le Caire, Doha et Riyad. À travers Otium Productions et Otium Events, notre équipe multinationale et pluridisciplinaire et nos partenaires locaux réalisent chaque projet selon des standards internationaux sans compromis, partout où celui-ci nous mène dans le monde.",
+  "Otium Group International is an international conglomerate headquartered in London, with offices in Amman, Beirut, Cairo, Doha and Riyadh. Through Otium Productions and Otium Events, our multinational, multidisciplinary team and local partners deliver to uncompromising international standards, wherever in the world the project takes us.": [
+    "Otium Group International est un conglomérat international dont le siège se trouve à Londres, avec des bureaux à Amman, Beyrouth, Le Caire, Doha et Riyad. À travers Otium Productions et Otium Events, notre équipe multinationale et pluridisciplinaire et nos partenaires locaux réalisent chaque projet selon des standards internationaux sans compromis, partout où celui-ci nous mène dans le monde.",
     "مجموعة أوتيوم الدولية هي مجموعة شركات دولية مقرها الرئيسي في لندن، ولها مكاتب في عمّان وبيروت والقاهرة والدوحة والرياض. من خلال أوتيوم للإنتاج وأوتيوم للفعاليات، يقدّم فريقنا المتعدد الجنسيات والتخصصات، بالتعاون مع شركائنا المحليين، أعمالًا تلتزم بأعلى المعايير الدولية دون مساومة، أينما يأخذنا المشروع حول العالم."
   ],
   "Our Story (pop-up)": [
     "Notre histoire (fenêtre contextuelle)",
     "قصتنا (نافذة منبثقة)"
   ],
-  "Otium International Group is a home for creative people who make things worth experiencing. We are headquartered in London, with offices in Amman, Beirut, Cairo, Doha and Riyadh. We create productions and events for clients around the world.": [
-    "Otium International Group rassemble des talents créatifs qui donnent vie à des expériences qui en valent la peine. Notre siège se trouve à Londres, avec des bureaux à Amman, Beyrouth, Le Caire, Doha et Riyad. Nous créons des productions et des événements pour des clients du monde entier.",
+  "Otium Group International is a home for creative people who make things worth experiencing. We are headquartered in London, with offices in Amman, Beirut, Cairo, Doha and Riyadh. We create productions and events for clients around the world.": [
+    "Otium Group International rassemble des talents créatifs qui donnent vie à des expériences qui en valent la peine. Notre siège se trouve à Londres, avec des bureaux à Amman, Beyrouth, Le Caire, Doha et Riyad. Nous créons des productions et des événements pour des clients du monde entier.",
     "مجموعة أوتيوم الدولية هي بيت للمبدعين الذين يصنعون تجارب تستحق أن تُعاش. يقع مقرنا الرئيسي في لندن، ولدينا مكاتب في عمّان وبيروت والقاهرة والدوحة والرياض. ننجز أعمالًا إنتاجية وننظّم فعاليات لعملاء حول العالم."
   ],
   "Our strength lies in how we combine two perspectives. We have the experience of an international group: the standards, the discipline and the ambition to take on projects of any scale. And we have the knowledge of people who know each place well: the right supplier, the right permit, the right way to welcome a guest. Together, they mean our clients never have to choose between a global outlook and a local touch.": [
@@ -1688,8 +1688,8 @@ window.OTIUM_TRANSLATIONS = {
     "En latin, otium signifie du temps bien employé. C’est ce que nous souhaitons offrir à toutes les personnes avec lesquelles nous travaillons.",
     "تعني كلمة «أوتيوم» باللاتينية وقتًا يُقضى فيما يستحق. وهذا ما نسعى إلى منحه لكل من يعمل معنا."
   ],
-  "Otium Productions is the production house of Otium International Group. We develop and make films, television series, documentaries, web-series, video podcasts and other original content, for broadcasters, platforms, brands and institutions. Our producers, directors and editors bring international standards of craft, and our crews and partners on the ground bring knowledge of each location.": [
-    "Otium Productions est la société de production d’Otium International Group. Nous développons et réalisons des films, des séries télévisées, des documentaires, des webséries, des podcasts vidéo et d’autres contenus originaux pour des diffuseurs, des plateformes, des marques et des institutions. Nos producteurs, réalisateurs et monteurs apportent un savoir-faire répondant aux standards internationaux, tandis que nos équipes et nos partenaires sur le terrain apportent leur connaissance de chaque lieu.",
+  "Otium Productions is the production house of Otium Group International. We develop and make films, television series, documentaries, web-series, video podcasts and other original content, for broadcasters, platforms, brands and institutions. Our producers, directors and editors bring international standards of craft, and our crews and partners on the ground bring knowledge of each location.": [
+    "Otium Productions est la société de production d’Otium Group International. Nous développons et réalisons des films, des séries télévisées, des documentaires, des webséries, des podcasts vidéo et d’autres contenus originaux pour des diffuseurs, des plateformes, des marques et des institutions. Nos producteurs, réalisateurs et monteurs apportent un savoir-faire répondant aux standards internationaux, tandis que nos équipes et nos partenaires sur le terrain apportent leur connaissance de chaque lieu.",
     "أوتيوم للإنتاج هي شركة الإنتاج التابعة لمجموعة أوتيوم الدولية. نطوّر وننتج الأفلام والمسلسلات التلفزيونية والأفلام الوثائقية ومسلسلات الويب والبودكاست المرئي وغيرها من أشكال المحتوى الأصلي للقنوات والمنصات والعلامات التجارية والمؤسسات. يقدّم منتجونا ومخرجونا ومونتيرونا خبرات فنية وفق معايير دولية، وتقدّم فرقنا وشركاؤنا الميدانيون معرفتهم بكل موقع."
   ],
   "Our team brings together writers, directors, producers, editors and sound designers from many countries, and that range gives our stories a voice that carries beyond borders. Based in London, with teams in Amman, Beirut, Cairo, Doha and Riyadh, we can produce anywhere with the confidence of people who know the ground: who to call, what to ask for, and how to put the people we film at ease.": [
@@ -1760,8 +1760,8 @@ window.OTIUM_TRANSLATIONS = {
     "Toutes les occasions, toutes les envergures.",
     "لكل مناسبة، مهما كان حجمها."
   ],
-  "Otium Events is the events company of Otium International Group. We create occasions that people talk about long afterwards. We work at every scale, from large concerts headlined by international stars to small, intimate evenings, and we also design corporate events, launches, luncheons, dinners, receptions, exhibitions and weddings.": [
-    "Otium Events est la société événementielle d’Otium International Group. Nous créons des occasions dont on parle longtemps après. Nous travaillons à toutes les échelles, des grands concerts avec des stars internationales en tête d’affiche aux petites soirées intimistes. Nous concevons également des événements d’entreprise, des lancements, des déjeuners, des dîners, des réceptions, des expositions et des mariages.",
+  "Otium Events is the events company of Otium Group International. We create occasions that people talk about long afterwards. We work at every scale, from large concerts headlined by international stars to small, intimate evenings, and we also design corporate events, launches, luncheons, dinners, receptions, exhibitions and weddings.": [
+    "Otium Events est la société événementielle d’Otium Group International. Nous créons des occasions dont on parle longtemps après. Nous travaillons à toutes les échelles, des grands concerts avec des stars internationales en tête d’affiche aux petites soirées intimistes. Nous concevons également des événements d’entreprise, des lancements, des déjeuners, des dîners, des réceptions, des expositions et des mariages.",
     "أوتيوم للفعاليات هي شركة الفعاليات التابعة لمجموعة أوتيوم الدولية. نصنع مناسبات يظل الناس يتحدثون عنها طويلًا بعد انتهائها. نعمل على جميع المستويات، من الحفلات الموسيقية الكبرى التي يتصدّرها نجوم عالميون إلى الأمسيات الصغيرة ذات الأجواء الحميمة، ونصمّم أيضًا فعاليات الشركات وحفلات الإطلاق وحفلات الغداء والعشاء والاستقبال والمعارض وحفلات الزفاف."
   ],
   "The size of the guest list changes the logistics, never the attention to detail. Whether we are managing a crowd of thousands or a table of ten, the same questions come first: who is coming, how should they feel, and what will they remember?": [
@@ -1920,8 +1920,8 @@ window.OTIUM_TRANSLATIONS = {
     "Des célébrations préparées avec le couple, dans le calme et avec attention, dans les lieux qui comptent pour lui.",
     "احتفالات نخطط لها مع العروسين بهدوء وعناية، في الأماكن التي تعني لهما الكثير."
   ],
-  "Otium International Group — Global standards. Local roots.": [
-    "Otium International Group — Des standards internationaux. Des racines locales.",
+  "Otium Group International — Global standards. Local roots.": [
+    "Otium Group International — Des standards internationaux. Des racines locales.",
     "مجموعة أوتيوم الدولية — معايير عالمية. جذور محلية."
   ],
   "London · Amman · Beirut · Cairo · Doha · Riyadh": [
@@ -1936,20 +1936,20 @@ window.OTIUM_TRANSLATIONS = {
     "Découvrir la page Events",
     "زيارة صفحة الفعاليات"
   ],
-  "Otium International Group. All rights reserved.": [
-    "Otium International Group. Tous droits réservés.",
+  "Otium Group International. All rights reserved.": [
+    "Otium Group International. Tous droits réservés.",
     "مجموعة أوتيوم الدولية. جميع الحقوق محفوظة."
   ],
   "Close company information": [
     "Fermer la présentation de la société",
     "إغلاق معلومات الشركة"
   ],
-  "About Us — Otium International Group": [
-    "À propos — Otium International Group",
+  "About Us — Otium Group International": [
+    "À propos — Otium Group International",
     "من نحن — مجموعة أوتيوم الدولية"
   ],
-  "Our Companies — Otium International Group": [
-    "Nos sociétés — Otium International Group",
+  "Our Companies — Otium Group International": [
+    "Nos sociétés — Otium Group International",
     "شركاتنا — مجموعة أوتيوم الدولية"
   ],
   "Films, television series, documentaries, web-series, video podcasts, branded and corporate content.": [
@@ -1960,8 +1960,8 @@ window.OTIUM_TRANSLATIONS = {
     "Concerts de grande envergure et intimistes, événements d’entreprise et lancements, déjeuners et dîners, réceptions, expositions et mariages.",
     "حفلات موسيقية كبرى وحميمة، وفعاليات شركات وحفلات إطلاق، وغداء وعشاء، واستقبالات ومعارض وحفلات زفاف."
   ],
-  "Otium Productions — Otium International Group": [
-    "Otium Productions — Otium International Group",
+  "Otium Productions — Otium Group International": [
+    "Otium Productions — Otium Group International",
     "أوتيوم للإنتاج — مجموعة أوتيوم الدولية"
   ],
   "Films, television series, documentaries, web-series and video podcasts.": [
@@ -2044,28 +2044,28 @@ window.OTIUM_TRANSLATIONS = {
     "Prestations événementielles",
     "خدمات الفعاليات"
   ],
-  "Contact — Otium International Group": [
-    "Contact — Otium International Group",
+  "Contact — Otium Group International": [
+    "Contact — Otium Group International",
     "تواصل معنا — مجموعة أوتيوم الدولية"
   ],
   "London headquarters": [
     "Siège à Londres",
     "المقر الرئيسي في لندن"
   ],
-  "Contact Otium International Group for productions and events. London headquarters, with offices in Amman, Beirut, Cairo, Doha and Riyadh.": [
-    "Contactez Otium International Group pour vos productions et événements. Siège à Londres, avec des bureaux à Amman, Beyrouth, Le Caire, Doha et Riyad.",
+  "Contact Otium Group International for productions and events. London headquarters, with offices in Amman, Beirut, Cairo, Doha and Riyadh.": [
+    "Contactez Otium Group International pour vos productions et événements. Siège à Londres, avec des bureaux à Amman, Beyrouth, Le Caire, Doha et Riyad.",
     "تواصل مع مجموعة أوتيوم الدولية للإنتاج والفعاليات. مقرنا الرئيسي في لندن، ولدينا مكاتب في عمّان وبيروت والقاهرة والدوحة والرياض."
   ],
-  "Welcome to Otium International Group": [
-    "Bienvenue chez Otium International Group",
+  "Welcome to Otium Group International": [
+    "Bienvenue chez Otium Group International",
     "مرحبًا بك في مجموعة أوتيوم الدولية"
   ],
-  "OTIUM INTERNATIONAL GROUP — PROJECT INQUIRY": [
-    "OTIUM INTERNATIONAL GROUP — DEMANDE DE PROJET",
+  "OTIUM GROUP INTERNATIONAL — PROJECT INQUIRY": [
+    "OTIUM GROUP INTERNATIONAL — DEMANDE DE PROJET",
     "مجموعة أوتيوم الدولية — استفسار عن مشروع"
   ],
-  "This brief was prepared locally and has not been submitted to Otium International Group.": [
-    "Ce brief a été préparé localement et n’a pas été transmis à Otium International Group.",
+  "This brief was prepared locally and has not been submitted to Otium Group International.": [
+    "Ce brief a été préparé localement et n’a pas été transmis à Otium Group International.",
     "أُعدّ هذا الموجز محليًا ولم يُرسل إلى مجموعة أوتيوم الدولية."
   ],
   "Dive in": [

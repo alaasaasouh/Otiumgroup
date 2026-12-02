@@ -34,7 +34,7 @@ body{background:#252a29;color:var(--ink)}
 @media(max-width:600px){.field input,.field select,.field textarea{font-size:16px}.form-grid{grid-template-columns:1fr}.field{grid-column:1/-1}}
 @media(max-height:650px){.mobile-menu{padding-top:100px;gap:24px}.mobile-menu nav a{font-size:28px;padding-block:7px}}
 @media(prefers-reduced-motion:reduce){.company-row,.company-feature img,.brand-accordions summary span{transition:none}}
-/* Otium International wordmark: full transparent lockup, never crop the ribbon I. */
+/* Otium Group International wordmark: full transparent lockup, never crop the ribbon I. */
 .brand { flex-shrink:0; }
 .brand-logo { display:block; width:180px; height:auto; object-fit:contain; }
 .intro-identity .brand-logo { width:min(360px,85vw); height:auto; }

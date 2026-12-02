@@ -24,7 +24,7 @@
     static(){
       if(finished)return;
       progress.hidden=true;
-      status.textContent='Welcome to Otium International Group';
+      status.textContent='Welcome to Otium Group International';
     }
   };
   if(!document.documentElement.classList.contains('intro-pending')){finish();return;}

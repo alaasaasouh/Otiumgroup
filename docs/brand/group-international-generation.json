@@ -1,0 +1,7 @@
+{
+  "tool": "Built-in image_gen",
+  "date": "2026-12-02",
+  "editTarget": "assets/images/otium-international-logo.png (previous master at commit 4ff7020)",
+  "output": "assets/images/otium-group-international-logo.png",
+  "prompt": "Use case: text-localization. Edit target: the supplied existing transparent OTIUM logo. Make exactly one change: replace the subtitle 'INTERNATIONAL GROUP' beneath OTIUM with the exact uppercase wording 'GROUP INTERNATIONAL'. The final full identity must read OTIUM above and GROUP INTERNATIONAL below, with GROUP first and INTERNATIONAL second. Keep that subtitle on one single line spanning from the left edge of O to the right edge of M. Match the existing subtitle's uppercase sans-serif letterforms, dimensional bevels, earthy beige/taupe colors, muted olive shadows, cap height and baseline, and balanced tracking. Preserve the large OTIUM wordmark above as closely as possible, including its O,T,U,M shapes, sculptural ribbon I with internal filmstrip detail, palette, gradients, lighting, margins, overall framing and scale. Preserve the complete wide 3:1 lockup with no cropped letters. Output a high-resolution transparent PNG, ideally at the original 2172 by 724 size. Genuinely transparent background, no extra text, symbols, backdrop or checkerboard pattern."
+}

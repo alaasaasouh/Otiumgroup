@@ -64,7 +64,7 @@ console.log('French and Arabic coverage verified for every static page string an
    await page.locator('.form-result a[download]').waitFor();
    const brief=await page.locator('.form-result a[download]').evaluate(async el=>(await fetch(el.href)).text());
    assert(brief.includes('Test Visitor')&&brief.includes('Original Company')&&brief.includes('The art of making things happen.'));
-   assert(brief.includes(language==='en'?'PROJECT INQUIRY':catalog['OTIUM INTERNATIONAL GROUP — PROJECT INQUIRY'][language==='fr'?0:1]));
+   assert(brief.includes(language==='en'?'PROJECT INQUIRY':catalog['OTIUM GROUP INTERNATIONAL — PROJECT INQUIRY'][language==='fr'?0:1]));
    assert(brief.includes(language==='en'?'Events':catalog.Events[language==='fr'?0:1]));
    if(language!=='en'){
     await page.locator('[data-language-select]').first().selectOption('en');

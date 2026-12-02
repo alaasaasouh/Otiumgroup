@@ -34,7 +34,7 @@ own dialog.
 | 68–69 | Local knowledge, in every venue on its page |
 
 The group name, page titles, social metadata, contact-page office information and
-shared footer use Otium International Group (updated 2 December 2026). City references include London, Amman, Beirut,
+shared footer use Otium Group International (updated 2 December 2026). City references include London, Amman, Beirut,
 Cairo, Doha and Riyadh; London is identified as headquarters. No street addresses
 or phone numbers were inferred.
 

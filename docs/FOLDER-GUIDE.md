@@ -55,7 +55,7 @@ Windows retains empty concept working directories locally; all files have alread
 been archived and their paths are recorded in the manifest. The photo-review folder
 also remains in place because Windows denies renaming it; its originals are intact.
 
-The current logo is `assets/images/otium-international-logo.png`, with its subtitle updated on 2 December 2026; `scripts/build-brand.cjs` derives its favicon. Active companies are configured in `scripts/companies.cjs`. Homepage cards and production-format cards have dedicated markup helpers. Removed company directories are not deployed. The superseded logo is preserved under `_archive/cleanup-2026-10-20/` and previous masters remain in Git history.
+The current logo is `assets/images/otium-group-international-logo.png`, with its subtitle updated on 2 December 2026; `scripts/build-brand.cjs` derives its favicon. Active companies are configured in `scripts/companies.cjs`. Homepage cards and production-format cards have dedicated markup helpers. Removed company directories are not deployed. The superseded logo is preserved under `_archive/cleanup-2026-10-20/` and previous masters remain in Git history.
 
 ## Presentation refinements
 

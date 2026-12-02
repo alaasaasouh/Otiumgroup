@@ -1,5 +1,17 @@
 # Website change log
 
+## 2 December 2026 - Correct name to Otium Group International
+
+- Applied the corrected word order to all six pages, English/French brand strings,
+  page titles, social metadata, logo labels, opening screen and inquiry messages.
+  The natural Arabic name remains مجموعة أوتيوم الدولية.
+- Corrected the logo subtitle to GROUP INTERNATIONAL, with a new filename and
+  cache version shared by every logo placement.
+- Preserved the superseded brand's prompt and verification records as history.
+- Validation passed: production build, all 65 paragraphs and six responsive pages
+  in three languages, images and animation frames, mocked contact submissions,
+  translated brief downloads, logo previews, and a clean deployable brand scan.
+
 ## 2 December 2026 - Otium International Group
 
 - Renamed the group throughout the six pages, English/French/Arabic translations,

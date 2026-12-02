@@ -1,14 +1,17 @@
-# Otium International Group identity
+# Otium Group International identity
 
 Updated on 2 December 2026 at the client's request: the original OTIUM lettering
 and sculptural I, with earthy beige, taupe, and muted olive gradients, and
-INTERNATIONAL GROUP spanning the full wordmark width. This replaces the subtitle
+GROUP INTERNATIONAL spanning the full wordmark width. This corrects the earlier
+International Group order requested on the same date and replaces the subtitle
 of the earthy-gradient identity approved on 17 November 2026.
 
-- Website master: [otium-international-logo.png](../../assets/images/otium-international-logo.png).
+- Website master: [otium-group-international-logo.png](../../assets/images/otium-group-international-logo.png).
 - Presentation: [interactive proof](logo-presentation.html) and [PNG preview](logo-preview.png).
-- Latest edit prompt: [international-generation.json](international-generation.json).
-  Validation: [international-verification.json](international-verification.json).
+- Latest edit prompt: [group-international-generation.json](group-international-generation.json).
+  Validation: [group-international-verification.json](group-international-verification.json).
+  The superseded edit and validation records remain in `international-generation.json`
+  and `international-verification.json` for provenance.
   Original generation directions: [generation-prompts.json](generation-prompts.json). The built-in
   image generation tool edited the original supplied logo; the approved PNG was copied
   into the website without further recoloring or geometry changes.

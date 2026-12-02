@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-02",
+  "result": "passed",
+  "brand": "Otium Group International",
+  "languages": [
+    "en",
+    "fr",
+    "ar"
+  ],
+  "pages": [
+    "/",
+    "/about/",
+    "/divisions/",
+    "/production/",
+    "/events/",
+    "/contact/"
+  ],
+  "checks": {
+    "productionBuild": "npm run build:vercel passed",
+    "clientContent": "All 65 paragraphs and six pages passed in English, French and Arabic, including Our Story and 1440/810/390/320 pixel layouts",
+    "brandRegression": "Corrected page titles, translated alternative text and versioned logo URLs passed; former English names absent from generated output",
+    "assets": "All six pages and 290 animation frames passed",
+    "contact": "Mocked delivery payloads, validation and error/success cases passed in all three languages; no emails sent",
+    "downloads": "All three downloaded inquiry briefs use the corrected brand",
+    "visual": "Updated logo proof, desktop header and Arabic mobile page reviewed"
+  },
+  "logo": {
+    "path": "assets/images/otium-group-international-logo.png",
+    "width": 2172,
+    "height": 724,
+    "transparent": true,
+    "tool": "Built-in image_gen"
+  },
+  "arabicName": "مجموعة أوتيوم الدولية"
+}
