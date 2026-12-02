@@ -34,13 +34,14 @@ own dialog.
 | 68–69 | Local knowledge, in every venue on its page |
 
 The group name, page titles, social metadata, contact-page office information and
-shared footer use Otium Nexus Group. City references include London, Amman, Beirut,
+shared footer use Otium International Group (updated 2 December 2026). City references include London, Amman, Beirut,
 Cairo, Doha and Riyadh; London is identified as headquarters. No street addresses
 or phone numbers were inferred.
 
 ## Implementation and preservation
 
-- The English document body is used verbatim. Headings and service descriptions
+- The English document body retains the client copy, with the requested company-name
+  change and revised Our Name paragraphs 12 and 14 in all three languages. Headings and service descriptions
   are arranged for the existing layouts. The document’s “pop-up” notes are
   implemented as interactions, rather than displayed as customer-facing text.
 - Our Story and the full pages use one source of copy.

@@ -73,6 +73,9 @@ console.log('All generated page strings have French and Arabic translations.');
         if (!route) await page.locator(`[data-language="${language}"]`).click();
         assert.equal(await page.locator('html').getAttribute('lang'),language);
         assert.equal(await page.locator('html').getAttribute('dir'),language==='ar'?'rtl':'ltr');
+        assert(!/nexus|نيكسوس/i.test(await page.content()),language+' '+route+' contains the former brand');
+        assert.equal(await page.locator('.site-header .brand-logo').getAttribute('alt'),language==='ar'?'مجموعة أوتيوم الدولية':'Otium International Group');
+        assert(await page.locator('.brand-logo').evaluateAll(images=>images.every(img=>img.src.includes('/assets/images/otium-international-logo.png?v=international-20261202'))),language+' '+route+' must use the International logo');
         assert.equal(await page.locator('h1').count(),1);
         const duplicateIds = await page.evaluate(()=>{const ids=[...document.querySelectorAll('[id]')].map(el=>el.id);return ids.filter((id,i)=>ids.indexOf(id)!==i)});
         assert.deepEqual(duplicateIds,[],route+' duplicate IDs');
@@ -85,8 +88,8 @@ console.log('All generated page strings have French and Arabic translations.');
         await page.setViewportSize({width:1440,height:1000});
         if (!route) {
           if (language==='en') {
-            assert.equal(await page.title(),'Otium Nexus Group — Global standards. Local roots.');
-            assert.equal(await page.locator('.site-header .brand-logo').getAttribute('alt'),'Otium Nexus Group');
+            assert.equal(await page.title(),'Otium International Group — Global standards. Local roots.');
+            assert.equal(await page.locator('.site-header .brand-logo').getAttribute('alt'),'Otium International Group');
           }
           await checkParagraphs([2,3,24],page,'Homepage');
           for (const [id,open,ids] of [['our-story','[data-story-open]',storyIds]]) {

@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-17",
-  "approvedDirection": "Original sculptural I with earthy gradients and full-width NEXUS GROUP",
+  "date": "2026-12-02",
+  "approvedDirection": "Original sculptural I with earthy gradients and full-width INTERNATIONAL GROUP",
   "preChangeCommit": "0c31430a7314f6916e774905afe887719305b94e",
   "localBackup": "_archive/brand-update-2026-11-17",
   "sourceSnapshot": {
@@ -21,9 +21,9 @@
   ],
   "current": [
     {
-      "path": "assets/images/otium-nexus-logo.png",
-      "bytes": 956996,
-      "sha256": "1d96685415c6d7a36b385b88aba5927b68107c79cc975273d6eb929be9f72a9e"
+      "path": "assets/images/otium-international-logo.png",
+      "bytes": 1052745,
+      "sha256": "6895aac3a7beaf513125c6d4f82e1da9dc21e238e18f4d269bcfbe854a64a00c"
     },
     {
       "path": "assets/favicon.png",
@@ -36,5 +36,24 @@
     "height": 724,
     "transparent": true
   },
-  "brandUrlVersion": "earthy-20261117"
+  "brandUrlVersion": "international-20261202",
+  "revisions": [
+    {
+      "date": "2026-11-17",
+      "direction": "Original sculptural I with earthy gradients and full-width NEXUS GROUP",
+      "brandUrlVersion": "earthy-20261117",
+      "assets": [
+        {
+          "path": "assets/images/otium-nexus-logo.png",
+          "bytes": 956996,
+          "sha256": "1d96685415c6d7a36b385b88aba5927b68107c79cc975273d6eb929be9f72a9e"
+        },
+        {
+          "path": "assets/favicon.png",
+          "bytes": 23085,
+          "sha256": "007fb03a2b1320ff0400037d85c1a32ccab6aaa09cbb2482856b4cc098a78283"
+        }
+      ]
+    }
+  ]
 }

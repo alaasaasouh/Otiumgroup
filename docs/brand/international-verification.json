@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-02",
+  "result": "passed",
+  "brand": "Otium International Group",
+  "languages": [
+    "en",
+    "fr",
+    "ar"
+  ],
+  "pages": [
+    "/",
+    "/about/",
+    "/divisions/",
+    "/production/",
+    "/events/",
+    "/contact/"
+  ],
+  "checks": {
+    "productionBuild": "npm run build:vercel passed",
+    "clientContent": "All 65 numbered paragraphs, all six pages, Our Story and responsive layouts at 1440, 810, 390 and 320 pixels passed in all three languages",
+    "brandRegression": "No former brand in rendered pages; updated logo references and translated alternative text passed",
+    "assets": "All six pages and 290 animation frames passed",
+    "contact": "Mocked form delivery, payload brand, success and failure cases passed in all three languages; no emails sent",
+    "downloads": "Local inquiry briefs use International branding in all three languages",
+    "domains": "Seven local browser origins at 1440 and 390 pixels, all three languages, navigation, metadata and no-JavaScript checks passed",
+    "deploymentOutput": "No Nexus or Arabic transliteration found in dist; old logo filename removed",
+    "visual": "Logo proof, desktop header and Arabic mobile page reviewed"
+  },
+  "logo": {
+    "path": "assets/images/otium-international-logo.png",
+    "width": 2172,
+    "height": 724,
+    "transparent": true,
+    "tool": "Built-in image_gen"
+  },
+  "deployment": "Local source and dist updated; no deployment performed"
+}

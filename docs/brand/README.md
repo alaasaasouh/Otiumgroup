@@ -1,12 +1,15 @@
-# Approved Otium identity
+# Otium International Group identity
 
-Approved on 17 November 2026: the original OTIUM lettering and sculptural I, with
-earthy beige, taupe, and muted olive gradients, no airplane, and NEXUS GROUP spanning
-the full wordmark width.
+Updated on 2 December 2026 at the client's request: the original OTIUM lettering
+and sculptural I, with earthy beige, taupe, and muted olive gradients, and
+INTERNATIONAL GROUP spanning the full wordmark width. This replaces the subtitle
+of the earthy-gradient identity approved on 17 November 2026.
 
-- Website master: [otium-nexus-logo.png](../../assets/images/otium-nexus-logo.png).
+- Website master: [otium-international-logo.png](../../assets/images/otium-international-logo.png).
 - Presentation: [interactive proof](logo-presentation.html) and [PNG preview](logo-preview.png).
-- Generation directions: [generation-prompts.json](generation-prompts.json). The built-in
+- Latest edit prompt: [international-generation.json](international-generation.json).
+  Validation: [international-verification.json](international-verification.json).
+  Original generation directions: [generation-prompts.json](generation-prompts.json). The built-in
   image generation tool edited the original supplied logo; the approved PNG was copied
   into the website without further recoloring or geometry changes.
 - Asset dimensions, SHA-256 hashes, and previous source commit: [asset manifest](asset-manifest.json).

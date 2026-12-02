@@ -17,7 +17,7 @@
   "coverage": [
     {
       "id": 1,
-      "text": "Otium Nexus Group: Homepage",
+      "text": "Otium International Group: Homepage",
       "placements": [],
       "instruction": {
         "id": 1,
@@ -35,7 +35,7 @@
     },
     {
       "id": 3,
-      "text": "Otium Nexus Group is an international conglomerate headquartered in London, with offices in Amman, Beirut, Cairo, Doha and Riyadh. Through Otium Productions and Otium Events, our multinational, multidisciplinary team and local partners deliver to uncompromising international standards, wherever in the world the project takes us.",
+      "text": "Otium International Group is an international conglomerate headquartered in London, with offices in Amman, Beirut, Cairo, Doha and Riyadh. Through Otium Productions and Otium Events, our multinational, multidisciplinary team and local partners deliver to uncompromising international standards, wherever in the world the project takes us.",
       "placements": [
         "Homepage"
       ]
@@ -61,7 +61,7 @@
     },
     {
       "id": 7,
-      "text": "Otium Nexus Group is a home for creative people who make things worth experiencing. We are headquartered in London, with offices in Amman, Beirut, Cairo, Doha and Riyadh. We create productions and events for clients around the world.",
+      "text": "Otium International Group is a home for creative people who make things worth experiencing. We are headquartered in London, with offices in Amman, Beirut, Cairo, Doha and Riyadh. We create productions and events for clients around the world.",
       "placements": [
         "our-story",
         "About Us page"
@@ -101,7 +101,7 @@
     },
     {
       "id": 12,
-      "text": "Both words in our name come from Latin, and each says something about who we are.",
+      "text": "Our name brings together Otium and International, two words that reflect who we are.",
       "placements": [
         "our-story",
         "About Us page"
@@ -117,7 +117,7 @@
     },
     {
       "id": 14,
-      "text": "Nexus means the point at which separate things are joined. It comes from the Latin nectere, to bind. It describes our team of many nationalities, our offices in six cities, and the way we link people, places and ideas.",
+      "text": "International reflects our team’s many nationalities, our offices in six cities, and the connections we build between people, places and ideas.",
       "placements": [
         "our-story",
         "About Us page"
@@ -214,7 +214,7 @@
     },
     {
       "id": 28,
-      "text": "Otium Productions is the production house of Otium Nexus Group. We develop and make films, television series, documentaries, web-series, video podcasts and other original content, for broadcasters, platforms, brands and institutions. Our producers, directors and editors bring international standards of craft, and our crews and partners on the ground bring knowledge of each location.",
+      "text": "Otium Productions is the production house of Otium International Group. We develop and make films, television series, documentaries, web-series, video podcasts and other original content, for broadcasters, platforms, brands and institutions. Our producers, directors and editors bring international standards of craft, and our crews and partners on the ground bring knowledge of each location.",
       "placements": [
         "Productions page"
       ]
@@ -368,7 +368,7 @@
     },
     {
       "id": 51,
-      "text": "Otium Events is the events company of Otium Nexus Group. We create occasions that people talk about long afterwards. We work at every scale, from large concerts headlined by international stars to small, intimate evenings, and we also design corporate events, launches, luncheons, dinners, receptions, exhibitions and weddings.",
+      "text": "Otium Events is the events company of Otium International Group. We create occasions that people talk about long afterwards. We work at every scale, from large concerts headlined by international stars to small, intimate evenings, and we also design corporate events, launches, luncheons, dinners, receptions, exhibitions and weddings.",
       "placements": [
         "Events page"
       ]

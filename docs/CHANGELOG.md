@@ -1,5 +1,18 @@
 # Website change log
 
+## 2 December 2026 - Otium International Group
+
+- Renamed the group throughout the six pages, English/French/Arabic translations,
+  page titles and social metadata, logo labels, language entry and contact inquiries.
+- Replaced the logo subtitle with INTERNATIONAL GROUP and refreshed its asset URL.
+- Updated Our Name in the About page and Our Story dialog in all three languages
+  to explain International while preserving the Otium explanation.
+- Retained the original document path and hash for provenance; the current copy
+  includes this requested rebrand.
+- Validation passed: production build, all 65 paragraphs in three languages,
+  six responsive pages, images and animation frames, contact payloads and local
+  brief downloads, seven local browser origins, and a clean deployable brand scan.
+
 ## 18 November 2026 - Repository and local folder cleanup
 
 - Removed superseded About/story helpers, the old portal-frame extractor and the

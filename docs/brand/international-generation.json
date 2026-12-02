@@ -1,0 +1,7 @@
+{
+  "tool": "Built-in image_gen",
+  "date": "2026-12-02",
+  "editTarget": "assets/images/otium-nexus-logo.png (previous master in Git history)",
+  "output": "assets/images/otium-international-logo.png",
+  "prompt": "Use case: text-localization. Edit target: the supplied existing transparent OTIUM logo PNG. Make exactly one brand-name text change: replace the subtitle 'NEXUS GROUP' beneath the large OTIUM letters with the exact uppercase text 'INTERNATIONAL GROUP'. Fit INTERNATIONAL GROUP on one single line spanning from the left edge of O to the right edge of M. Match the original subtitle's uppercase sans-serif lettering, dimensional beveled style, earthy beige/taupe with muted olive shadows, height, baseline, and spacing style, adjusting letter spacing for the longer wording. Preserve the entire large OTIUM wordmark above as closely as possible: same O,T,U,M geometry, same distinctive sculptural ribbon I with its internal filmstrip detail, exact palette, gradients, lighting, framing, scale and position. Preserve original overall wide 3:1 lockup proportions and all clear margins; do not crop the ribbon I or any letter. Output a high-resolution PNG with a genuinely transparent background. No extra text, no added symbols, no background or checkerboard pattern."
+}

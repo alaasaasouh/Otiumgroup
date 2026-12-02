@@ -1,4 +1,4 @@
-/* Exact client copy, extracted from the supplied Word document. */
+/* Client copy from the supplied Word document, with the requested International rebrand. */
 const source = require('./client-content.json');
 const paragraphs = new Map(source.paragraphs.map(p => [p.id, p.text]));
 const esc = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
@@ -29,7 +29,7 @@ function photo(section, base = '') {
   return `<img class="story-photo" src="${base}assets/images/${section.photo}-800.webp" srcset="${base}assets/images/${section.photo}-800.webp 800w, ${base}assets/images/${section.photo}-1600.webp 1600w" sizes="(max-width:600px) 80vw, 620px" alt="${section.alt}" width="1600" height="900" loading="lazy" decoding="async">`;
 }
 function storyDialog() {
-  return `<dialog class="story-dialog" id="our-story" aria-labelledby="story-title"><div class="story-shell"><button class="story-close" type="button" data-story-close aria-label="Close our story" autofocus><span aria-hidden="true">×</span></button><p class="eyebrow no-dot">Otium Nexus Group</p><h2 id="story-title">Our Story</h2><div class="story-sections">${storySections.map((s,i) => `<section><span class="story-number" aria-hidden="true">0${i+1}</span><div>${heading(s.heading,3)}${ps(s.ids)}${photo(s)}</div></section>`).join('')}</div></div></dialog>`;
+  return `<dialog class="story-dialog" id="our-story" aria-labelledby="story-title"><div class="story-shell"><button class="story-close" type="button" data-story-close aria-label="Close our story" autofocus><span aria-hidden="true">×</span></button><p class="eyebrow no-dot">Otium International Group</p><h2 id="story-title">Our Story</h2><div class="story-sections">${storySections.map((s,i) => `<section><span class="story-number" aria-hidden="true">0${i+1}</span><div>${heading(s.heading,3)}${ps(s.ids)}${photo(s)}</div></section>`).join('')}</div></div></dialog>`;
 }
 function aboutPage() {
   return `<div class="about-chapters container"><h1 class="document-about-title">Our Story</h1>${storySections.map((s,i) => `<section class="about-chapter about-${s.className}" aria-labelledby="about-${s.className}-title"><div class="about-chapter-heading"><span class="about-chapter-number" aria-hidden="true">0${i+1}</span>${heading(s.heading,2,`id="about-${s.className}-title"`)}${s.photo ? `<figure class="about-chapter-photo">${photo(s,'../')}</figure>` : ''}</div><div class="about-chapter-copy">${ps(s.ids)}</div></section>`).join('')}</div>`;

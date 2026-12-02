@@ -41,8 +41,8 @@ assets and their provenance; the portal and stock photographs are no longer disp
 
 ## Otium identity
 
-- Current master: `assets/images/otium-nexus-logo.png`, the client-approved earthy-gradient revision of 17 November 2026, 2172 x 724 pixels with transparency.
-- Created with the built-in image generation tool from the supplied gold artwork. The approved design retains the original typography, sculptural I, and dimensional gradients; it removes the airplane, uses beige/taupe/olive tones, and extends NEXUS GROUP across the wordmark width.
+- Current master: `assets/images/otium-international-logo.png`, updated on 2 December 2026, 2172 x 724 pixels with transparency.
+- Edited with the built-in image generation tool to replace the subtitle with INTERNATIONAL GROUP. The design retains the original typography, sculptural I, and earthy beige/taupe/olive gradients. The previous master is retained in Git history.
 - Headers, the opening screen, footers and contact page all use this same master. Layout and navbar sizing are unchanged.
 - `assets/favicon.png` is derived from the approved I by `scripts/build-brand.cjs`.
 - Previous gold logo and favicon: `_archive/brand-update-2026-11-17/before/assets/` and Git commit `0c31430`.

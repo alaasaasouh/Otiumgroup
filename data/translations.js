@@ -1524,13 +1524,13 @@ window.OTIUM_TRANSLATIONS = {
     "LinkedIn",
     "لينكدإن"
   ],
-  "Otium Nexus Group": [
-    "Otium Nexus Group",
-    "مجموعة أوتيوم نيكسوس"
+  "Otium International Group": [
+    "Otium International Group",
+    "مجموعة أوتيوم الدولية"
   ],
-  "Otium Nexus Group home": [
-    "Accueil Otium Nexus Group",
-    "?????? ???????? ??????? ?????? ????"
+  "Otium International Group home": [
+    "Accueil Otium International Group",
+    "الصفحة الرئيسية لمجموعة أوتيوم الدولية"
   ],
   "A group bringing together productions and events. London, Doha, Beirut.": [
     "Un groupe r?unissant production et ?v?nementiel. Londres, Doha, Beyrouth et partout dans le monde.",
@@ -1620,25 +1620,25 @@ window.OTIUM_TRANSLATIONS = {
     "Notre histoire, notre mission et notre vision. Découvrez les idées et les personnes qui font vivre les productions et les événements Otium.",
     "قصتنا ومهمتنا ورؤيتنا. اكتشفوا الأفكار والأشخاص وراء إنتاجات أوتيوم وفعالياتها."
   ],
-  "Otium Nexus Group: Homepage": [
-    "Otium Nexus Group : page d’accueil",
-    "مجموعة أوتيوم نيكسوس: الصفحة الرئيسية"
+  "Otium International Group: Homepage": [
+    "Otium International Group : page d’accueil",
+    "مجموعة أوتيوم الدولية: الصفحة الرئيسية"
   ],
   "Global standards. Local roots.": [
     "Des standards internationaux. Des racines locales.",
     "معايير عالمية. جذور محلية."
   ],
-  "Otium Nexus Group is an international conglomerate headquartered in London, with offices in Amman, Beirut, Cairo, Doha and Riyadh. Through Otium Productions and Otium Events, our multinational, multidisciplinary team and local partners deliver to uncompromising international standards, wherever in the world the project takes us.": [
-    "Otium Nexus Group est un conglomérat international dont le siège se trouve à Londres, avec des bureaux à Amman, Beyrouth, Le Caire, Doha et Riyad. À travers Otium Productions et Otium Events, notre équipe multinationale et pluridisciplinaire et nos partenaires locaux réalisent chaque projet selon des standards internationaux sans compromis, partout où celui-ci nous mène dans le monde.",
-    "مجموعة أوتيوم نيكسوس هي مجموعة شركات دولية مقرها الرئيسي في لندن، ولها مكاتب في عمّان وبيروت والقاهرة والدوحة والرياض. من خلال أوتيوم للإنتاج وأوتيوم للفعاليات، يقدّم فريقنا المتعدد الجنسيات والتخصصات، بالتعاون مع شركائنا المحليين، أعمالًا تلتزم بأعلى المعايير الدولية دون مساومة، أينما يأخذنا المشروع حول العالم."
+  "Otium International Group is an international conglomerate headquartered in London, with offices in Amman, Beirut, Cairo, Doha and Riyadh. Through Otium Productions and Otium Events, our multinational, multidisciplinary team and local partners deliver to uncompromising international standards, wherever in the world the project takes us.": [
+    "Otium International Group est un conglomérat international dont le siège se trouve à Londres, avec des bureaux à Amman, Beyrouth, Le Caire, Doha et Riyad. À travers Otium Productions et Otium Events, notre équipe multinationale et pluridisciplinaire et nos partenaires locaux réalisent chaque projet selon des standards internationaux sans compromis, partout où celui-ci nous mène dans le monde.",
+    "مجموعة أوتيوم الدولية هي مجموعة شركات دولية مقرها الرئيسي في لندن، ولها مكاتب في عمّان وبيروت والقاهرة والدوحة والرياض. من خلال أوتيوم للإنتاج وأوتيوم للفعاليات، يقدّم فريقنا المتعدد الجنسيات والتخصصات، بالتعاون مع شركائنا المحليين، أعمالًا تلتزم بأعلى المعايير الدولية دون مساومة، أينما يأخذنا المشروع حول العالم."
   ],
   "Our Story (pop-up)": [
     "Notre histoire (fenêtre contextuelle)",
     "قصتنا (نافذة منبثقة)"
   ],
-  "Otium Nexus Group is a home for creative people who make things worth experiencing. We are headquartered in London, with offices in Amman, Beirut, Cairo, Doha and Riyadh. We create productions and events for clients around the world.": [
-    "Otium Nexus Group rassemble des talents créatifs qui donnent vie à des expériences qui en valent la peine. Notre siège se trouve à Londres, avec des bureaux à Amman, Beyrouth, Le Caire, Doha et Riyad. Nous créons des productions et des événements pour des clients du monde entier.",
-    "مجموعة أوتيوم نيكسوس هي بيت للمبدعين الذين يصنعون تجارب تستحق أن تُعاش. يقع مقرنا الرئيسي في لندن، ولدينا مكاتب في عمّان وبيروت والقاهرة والدوحة والرياض. ننجز أعمالًا إنتاجية وننظّم فعاليات لعملاء حول العالم."
+  "Otium International Group is a home for creative people who make things worth experiencing. We are headquartered in London, with offices in Amman, Beirut, Cairo, Doha and Riyadh. We create productions and events for clients around the world.": [
+    "Otium International Group rassemble des talents créatifs qui donnent vie à des expériences qui en valent la peine. Notre siège se trouve à Londres, avec des bureaux à Amman, Beyrouth, Le Caire, Doha et Riyad. Nous créons des productions et des événements pour des clients du monde entier.",
+    "مجموعة أوتيوم الدولية هي بيت للمبدعين الذين يصنعون تجارب تستحق أن تُعاش. يقع مقرنا الرئيسي في لندن، ولدينا مكاتب في عمّان وبيروت والقاهرة والدوحة والرياض. ننجز أعمالًا إنتاجية وننظّم فعاليات لعملاء حول العالم."
   ],
   "Our strength lies in how we combine two perspectives. We have the experience of an international group: the standards, the discipline and the ambition to take on projects of any scale. And we have the knowledge of people who know each place well: the right supplier, the right permit, the right way to welcome a guest. Together, they mean our clients never have to choose between a global outlook and a local touch.": [
     "Notre force réside dans notre façon de conjuguer deux perspectives. Nous avons l’expérience d’un groupe international : les standards, la rigueur et l’ambition nécessaires pour mener des projets de toute envergure. Nous avons aussi le savoir de celles et ceux qui connaissent chaque lieu : le bon fournisseur, la bonne autorisation, la bonne manière d’accueillir un invité. Ensemble, ces deux atouts permettent à nos clients de bénéficier à la fois d’une vision internationale et d’une attention locale.",
@@ -1656,17 +1656,9 @@ window.OTIUM_TRANSLATIONS = {
     "Notre nom",
     "اسمنا"
   ],
-  "Both words in our name come from Latin, and each says something about who we are.": [
-    "Les deux mots qui composent notre nom viennent du latin et expriment chacun une part de notre identité.",
-    "تعود الكلمتان في اسمنا إلى اللغة اللاتينية، وتعبّر كل منهما عن جانب من هويتنا."
-  ],
   "Otium is Latin for time well spent. It means hours freed from the daily routine of life and given to what enriches it: conversation, music, stories, beauty and good company. It is the feeling we hope to create every time someone watches, listens, dances or sits down at one of our tables.": [
     "En latin, Otium signifie du temps bien employé. Il désigne ces heures libérées de la routine quotidienne et consacrées à ce qui enrichit la vie : la conversation, la musique, les histoires, la beauté et la bonne compagnie. C’est le sentiment que nous souhaitons faire naître chaque fois qu’une personne regarde, écoute, danse ou s’installe à l’une de nos tables.",
     "تعني كلمة «أوتيوم» باللاتينية وقتًا يُقضى فيما يستحق. وهي تشير إلى ساعات تتحرر من روتين الحياة اليومي وتُكرَّس لما يثريها: الحوار والموسيقى والقصص والجمال والصحبة الطيبة. وهذا هو الشعور الذي نأمل أن نصنعه كلما شاهد أحدهم عملًا لنا، أو استمع، أو رقص، أو جلس إلى إحدى موائدنا."
-  ],
-  "Nexus means the point at which separate things are joined. It comes from the Latin nectere, to bind. It describes our team of many nationalities, our offices in six cities, and the way we link people, places and ideas.": [
-    "Nexus désigne le point où des éléments distincts se rejoignent. Il vient du latin nectere, qui signifie lier. Il décrit notre équipe aux multiples nationalités, nos bureaux dans six villes et notre façon de relier les personnes, les lieux et les idées.",
-    "تعني كلمة «نيكسوس» النقطة التي تلتقي عندها أشياء منفصلة. وهي مشتقة من الكلمة اللاتينية «nectere»، أي الربط. وتصف فريقنا المتعدد الجنسيات، ومكاتبنا في ست مدن، والطريقة التي نصل بها بين الناس والأماكن والأفكار."
   ],
   "Our name is a promise to connect the world's best talent and local knowledge, and to use it to craft lasting experiences.": [
     "Notre nom porte une promesse : réunir les meilleurs talents du monde et les savoirs locaux pour créer des expériences qui restent.",
@@ -1696,9 +1688,9 @@ window.OTIUM_TRANSLATIONS = {
     "En latin, otium signifie du temps bien employé. C’est ce que nous souhaitons offrir à toutes les personnes avec lesquelles nous travaillons.",
     "تعني كلمة «أوتيوم» باللاتينية وقتًا يُقضى فيما يستحق. وهذا ما نسعى إلى منحه لكل من يعمل معنا."
   ],
-  "Otium Productions is the production house of Otium Nexus Group. We develop and make films, television series, documentaries, web-series, video podcasts and other original content, for broadcasters, platforms, brands and institutions. Our producers, directors and editors bring international standards of craft, and our crews and partners on the ground bring knowledge of each location.": [
-    "Otium Productions est la société de production d’Otium Nexus Group. Nous développons et réalisons des films, des séries télévisées, des documentaires, des webséries, des podcasts vidéo et d’autres contenus originaux pour des diffuseurs, des plateformes, des marques et des institutions. Nos producteurs, réalisateurs et monteurs apportent un savoir-faire répondant aux standards internationaux, tandis que nos équipes et nos partenaires sur le terrain apportent leur connaissance de chaque lieu.",
-    "أوتيوم للإنتاج هي شركة الإنتاج التابعة لمجموعة أوتيوم نيكسوس. نطوّر وننتج الأفلام والمسلسلات التلفزيونية والأفلام الوثائقية ومسلسلات الويب والبودكاست المرئي وغيرها من أشكال المحتوى الأصلي للقنوات والمنصات والعلامات التجارية والمؤسسات. يقدّم منتجونا ومخرجونا ومونتيرونا خبرات فنية وفق معايير دولية، وتقدّم فرقنا وشركاؤنا الميدانيون معرفتهم بكل موقع."
+  "Otium Productions is the production house of Otium International Group. We develop and make films, television series, documentaries, web-series, video podcasts and other original content, for broadcasters, platforms, brands and institutions. Our producers, directors and editors bring international standards of craft, and our crews and partners on the ground bring knowledge of each location.": [
+    "Otium Productions est la société de production d’Otium International Group. Nous développons et réalisons des films, des séries télévisées, des documentaires, des webséries, des podcasts vidéo et d’autres contenus originaux pour des diffuseurs, des plateformes, des marques et des institutions. Nos producteurs, réalisateurs et monteurs apportent un savoir-faire répondant aux standards internationaux, tandis que nos équipes et nos partenaires sur le terrain apportent leur connaissance de chaque lieu.",
+    "أوتيوم للإنتاج هي شركة الإنتاج التابعة لمجموعة أوتيوم الدولية. نطوّر وننتج الأفلام والمسلسلات التلفزيونية والأفلام الوثائقية ومسلسلات الويب والبودكاست المرئي وغيرها من أشكال المحتوى الأصلي للقنوات والمنصات والعلامات التجارية والمؤسسات. يقدّم منتجونا ومخرجونا ومونتيرونا خبرات فنية وفق معايير دولية، وتقدّم فرقنا وشركاؤنا الميدانيون معرفتهم بكل موقع."
   ],
   "Our team brings together writers, directors, producers, editors and sound designers from many countries, and that range gives our stories a voice that carries beyond borders. Based in London, with teams in Amman, Beirut, Cairo, Doha and Riyadh, we can produce anywhere with the confidence of people who know the ground: who to call, what to ask for, and how to put the people we film at ease.": [
     "Notre équipe réunit des auteurs, des réalisateurs, des producteurs, des monteurs et des créateurs sonores de nombreux pays. Cette diversité donne à nos histoires une voix qui porte au-delà des frontières. Basés à Londres, avec des équipes à Amman, Beyrouth, Le Caire, Doha et Riyad, nous pouvons produire partout avec l’assurance de celles et ceux qui connaissent le terrain : qui appeler, quoi demander et comment mettre à l’aise les personnes que nous filmons.",
@@ -1768,9 +1760,9 @@ window.OTIUM_TRANSLATIONS = {
     "Toutes les occasions, toutes les envergures.",
     "لكل مناسبة، مهما كان حجمها."
   ],
-  "Otium Events is the events company of Otium Nexus Group. We create occasions that people talk about long afterwards. We work at every scale, from large concerts headlined by international stars to small, intimate evenings, and we also design corporate events, launches, luncheons, dinners, receptions, exhibitions and weddings.": [
-    "Otium Events est la société événementielle d’Otium Nexus Group. Nous créons des occasions dont on parle longtemps après. Nous travaillons à toutes les échelles, des grands concerts avec des stars internationales en tête d’affiche aux petites soirées intimistes. Nous concevons également des événements d’entreprise, des lancements, des déjeuners, des dîners, des réceptions, des expositions et des mariages.",
-    "أوتيوم للفعاليات هي شركة الفعاليات التابعة لمجموعة أوتيوم نيكسوس. نصنع مناسبات يظل الناس يتحدثون عنها طويلًا بعد انتهائها. نعمل على جميع المستويات، من الحفلات الموسيقية الكبرى التي يتصدّرها نجوم عالميون إلى الأمسيات الصغيرة ذات الأجواء الحميمة، ونصمّم أيضًا فعاليات الشركات وحفلات الإطلاق وحفلات الغداء والعشاء والاستقبال والمعارض وحفلات الزفاف."
+  "Otium Events is the events company of Otium International Group. We create occasions that people talk about long afterwards. We work at every scale, from large concerts headlined by international stars to small, intimate evenings, and we also design corporate events, launches, luncheons, dinners, receptions, exhibitions and weddings.": [
+    "Otium Events est la société événementielle d’Otium International Group. Nous créons des occasions dont on parle longtemps après. Nous travaillons à toutes les échelles, des grands concerts avec des stars internationales en tête d’affiche aux petites soirées intimistes. Nous concevons également des événements d’entreprise, des lancements, des déjeuners, des dîners, des réceptions, des expositions et des mariages.",
+    "أوتيوم للفعاليات هي شركة الفعاليات التابعة لمجموعة أوتيوم الدولية. نصنع مناسبات يظل الناس يتحدثون عنها طويلًا بعد انتهائها. نعمل على جميع المستويات، من الحفلات الموسيقية الكبرى التي يتصدّرها نجوم عالميون إلى الأمسيات الصغيرة ذات الأجواء الحميمة، ونصمّم أيضًا فعاليات الشركات وحفلات الإطلاق وحفلات الغداء والعشاء والاستقبال والمعارض وحفلات الزفاف."
   ],
   "The size of the guest list changes the logistics, never the attention to detail. Whether we are managing a crowd of thousands or a table of ten, the same questions come first: who is coming, how should they feel, and what will they remember?": [
     "Le nombre d’invités modifie la logistique, jamais l’attention portée aux détails. Que nous accueillions une foule de plusieurs milliers de personnes ou une table de dix convives, les mêmes questions passent en premier : qui vient, que doit-on leur faire ressentir et de quoi se souviendront-ils ?",
@@ -1928,9 +1920,9 @@ window.OTIUM_TRANSLATIONS = {
     "Des célébrations préparées avec le couple, dans le calme et avec attention, dans les lieux qui comptent pour lui.",
     "احتفالات نخطط لها مع العروسين بهدوء وعناية، في الأماكن التي تعني لهما الكثير."
   ],
-  "Otium Nexus Group — Global standards. Local roots.": [
-    "Otium Nexus Group — Des standards internationaux. Des racines locales.",
-    "مجموعة أوتيوم نيكسوس — معايير عالمية. جذور محلية."
+  "Otium International Group — Global standards. Local roots.": [
+    "Otium International Group — Des standards internationaux. Des racines locales.",
+    "مجموعة أوتيوم الدولية — معايير عالمية. جذور محلية."
   ],
   "London · Amman · Beirut · Cairo · Doha · Riyadh": [
     "Londres · Amman · Beyrouth · Le Caire · Doha · Riyad",
@@ -1944,21 +1936,21 @@ window.OTIUM_TRANSLATIONS = {
     "Découvrir la page Events",
     "زيارة صفحة الفعاليات"
   ],
-  "Otium Nexus Group. All rights reserved.": [
-    "Otium Nexus Group. Tous droits réservés.",
-    "مجموعة أوتيوم نيكسوس. جميع الحقوق محفوظة."
+  "Otium International Group. All rights reserved.": [
+    "Otium International Group. Tous droits réservés.",
+    "مجموعة أوتيوم الدولية. جميع الحقوق محفوظة."
   ],
   "Close company information": [
     "Fermer la présentation de la société",
     "إغلاق معلومات الشركة"
   ],
-  "About Us — Otium Nexus Group": [
-    "À propos — Otium Nexus Group",
-    "من نحن — مجموعة أوتيوم نيكسوس"
+  "About Us — Otium International Group": [
+    "À propos — Otium International Group",
+    "من نحن — مجموعة أوتيوم الدولية"
   ],
-  "Our Companies — Otium Nexus Group": [
-    "Nos sociétés — Otium Nexus Group",
-    "شركاتنا — مجموعة أوتيوم نيكسوس"
+  "Our Companies — Otium International Group": [
+    "Nos sociétés — Otium International Group",
+    "شركاتنا — مجموعة أوتيوم الدولية"
   ],
   "Films, television series, documentaries, web-series, video podcasts, branded and corporate content.": [
     "Films, séries télévisées, documentaires, webséries, podcasts vidéo, contenus de marque et d’entreprise.",
@@ -1968,9 +1960,9 @@ window.OTIUM_TRANSLATIONS = {
     "Concerts de grande envergure et intimistes, événements d’entreprise et lancements, déjeuners et dîners, réceptions, expositions et mariages.",
     "حفلات موسيقية كبرى وحميمة، وفعاليات شركات وحفلات إطلاق، وغداء وعشاء، واستقبالات ومعارض وحفلات زفاف."
   ],
-  "Otium Productions — Otium Nexus Group": [
-    "Otium Productions — Otium Nexus Group",
-    "أوتيوم للإنتاج — مجموعة أوتيوم نيكسوس"
+  "Otium Productions — Otium International Group": [
+    "Otium Productions — Otium International Group",
+    "أوتيوم للإنتاج — مجموعة أوتيوم الدولية"
   ],
   "Films, television series, documentaries, web-series and video podcasts.": [
     "Films, séries télévisées, documentaires, webséries et podcasts vidéo.",
@@ -2052,29 +2044,29 @@ window.OTIUM_TRANSLATIONS = {
     "Prestations événementielles",
     "خدمات الفعاليات"
   ],
-  "Contact — Otium Nexus Group": [
-    "Contact — Otium Nexus Group",
-    "تواصل معنا — مجموعة أوتيوم نيكسوس"
+  "Contact — Otium International Group": [
+    "Contact — Otium International Group",
+    "تواصل معنا — مجموعة أوتيوم الدولية"
   ],
   "London headquarters": [
     "Siège à Londres",
     "المقر الرئيسي في لندن"
   ],
-  "Contact Otium Nexus Group for productions and events. London headquarters, with offices in Amman, Beirut, Cairo, Doha and Riyadh.": [
-    "Contactez Otium Nexus Group pour vos productions et événements. Siège à Londres, avec des bureaux à Amman, Beyrouth, Le Caire, Doha et Riyad.",
-    "تواصل مع مجموعة أوتيوم نيكسوس للإنتاج والفعاليات. مقرنا الرئيسي في لندن، ولدينا مكاتب في عمّان وبيروت والقاهرة والدوحة والرياض."
+  "Contact Otium International Group for productions and events. London headquarters, with offices in Amman, Beirut, Cairo, Doha and Riyadh.": [
+    "Contactez Otium International Group pour vos productions et événements. Siège à Londres, avec des bureaux à Amman, Beyrouth, Le Caire, Doha et Riyad.",
+    "تواصل مع مجموعة أوتيوم الدولية للإنتاج والفعاليات. مقرنا الرئيسي في لندن، ولدينا مكاتب في عمّان وبيروت والقاهرة والدوحة والرياض."
   ],
-  "Welcome to Otium Nexus Group": [
-    "Bienvenue chez Otium Nexus Group",
-    "مرحبًا بك في مجموعة أوتيوم نيكسوس"
+  "Welcome to Otium International Group": [
+    "Bienvenue chez Otium International Group",
+    "مرحبًا بك في مجموعة أوتيوم الدولية"
   ],
-  "OTIUM NEXUS GROUP — PROJECT INQUIRY": [
-    "OTIUM NEXUS GROUP — DEMANDE DE PROJET",
-    "مجموعة أوتيوم نيكسوس — استفسار عن مشروع"
+  "OTIUM INTERNATIONAL GROUP — PROJECT INQUIRY": [
+    "OTIUM INTERNATIONAL GROUP — DEMANDE DE PROJET",
+    "مجموعة أوتيوم الدولية — استفسار عن مشروع"
   ],
-  "This brief was prepared locally and has not been submitted to Otium Nexus Group.": [
-    "Ce brief a été préparé localement et n’a pas été transmis à Otium Nexus Group.",
-    "أُعدّ هذا الموجز محليًا ولم يُرسل إلى مجموعة أوتيوم نيكسوس."
+  "This brief was prepared locally and has not been submitted to Otium International Group.": [
+    "Ce brief a été préparé localement et n’a pas été transmis à Otium International Group.",
+    "أُعدّ هذا الموجز محليًا ولم يُرسل إلى مجموعة أوتيوم الدولية."
   ],
   "Dive in": [
     "Plongez",
@@ -2299,5 +2291,13 @@ window.OTIUM_TRANSLATIONS = {
   "From cultural nuances and local regulations to exceptional venues and trusted talent, we navigate every market with confidence, delivering experiences that feel authentic to their setting and extraordinary in their impact.": [
     "Des nuances culturelles et réglementations locales aux lieux exceptionnels et talents de confiance, nous évoluons sur chaque marché avec assurance, créant des expériences authentiques à leur cadre et extraordinaires par leur impact.",
     "من التفاصيل الثقافية والأنظمة المحلية إلى المواقع الاستثنائية والمواهب الموثوقة، نعمل بثقة في كل سوق، ونقدّم تجارب تنسجم بأصالة مع بيئتها وتترك أثرًا استثنائيًا."
+  ],
+  "Our name brings together Otium and International, two words that reflect who we are.": [
+    "Notre nom associe Otium et International, deux mots qui reflètent qui nous sommes.",
+    "يجمع اسمنا بين «أوتيوم» و«الدولية»، وتعبّر كل كلمة عن جانب من هويتنا."
+  ],
+  "International reflects our team’s many nationalities, our offices in six cities, and the connections we build between people, places and ideas.": [
+    "International reflète la diversité des nationalités au sein de notre équipe, nos bureaux dans six villes et les liens que nous créons entre les personnes, les lieux et les idées.",
+    "تعكس كلمة «الدولية» تعدّد جنسيات فريقنا، ووجود مكاتبنا في ست مدن، والروابط التي نبنيها بين الأشخاص والأماكن والأفكار."
   ]
 };
