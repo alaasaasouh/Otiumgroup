@@ -5,10 +5,10 @@ Keep the published page and asset paths stable: both hosts use the same static w
 | Location | Purpose |
 | --- | --- |
 | `index.html` and five page folders | Six published pages covering the group, Productions, Events, companies, about and contact |
-| Six root CSS files | Shared styles, brand theme, hero, Production, portfolio, and localization |
+| Seven root CSS files | Shared styles, brand theme, hero, video hero, Production, portfolio, and localization |
 | `assets/images/` | Current responsive website images and logo |
 | `assets/fonts/` | Six WOFF2 font files and their two licenses |
-| `frames/`, `frames/mobile/` | All 290 required animation JPGs |
+| `frames/hero-video/`, `frames/hero-video/mobile/` | 120 desktop and 120 portrait WebP animation frames |
 | `public/images/production/projects/` | Eight current Production posters; preserve this URL path |
 | `data/` | Runtime contact configuration, live portfolio and translations |
 | `js/` | Browser behavior and the committed generated player bundle/licenses |
@@ -23,6 +23,19 @@ Keep the published page and asset paths stable: both hosts use the same static w
 | `preview/` | Regenerable screenshots and inspection output; ignored |
 | `dist/` | Generated Vercel output; ignored |
 | `node_modules/` | Installed development/build dependencies; ignored |
+
+## Cleanup on 13 December 2026
+
+The current video hero replaces the previous photo sequence. Its 290 unused JPGs,
+old photo-animation builder and temporary video inspection script are preserved in
+`_archive/cleanup-2026-12-13/`. The supplied MP4 and video-to-website instructions
+are in that archive's `source/` folder. A local `manifest.json` records every move
+and verifies each file's SHA-256. The archive is excluded from Git and deployments.
+
+Only the 240 current WebP frames and their independent posters are published.
+Generated `dist/` and `preview/` output can be recreated with the build and browser
+checks. Installed dependencies, original client photography and existing backups
+remain available. See [the current hero guide](HERO-ANIMATION.md) for rebuilding.
 
 ## Cleanup on 5 October 2026
 

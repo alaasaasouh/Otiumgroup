@@ -22,6 +22,7 @@ client files are preserved; see the [folder guide](docs/FOLDER-GUIDE.md).
 | Video titles, categories, posters, Mux IDs | `data/portfolio.js` |
 | Contact configuration | `data/site.js` |
 | Language screen | `scripts/home-intro-markup.cjs`, `js/home-intro.js`, `hero.css` |
+| Scroll-driven video hero | `scripts/home-video-hero.cjs`, `js/hero.js`, `video-hero.css`, `data/hero-video.js` |
 | French and Arabic translations | `data/translations.js`, `js/i18n.js`, `i18n.css` |
 | Shared and page styling | Root CSS files |
 | Video player source | `src/otium-video-player.jsx` |
@@ -43,7 +44,7 @@ With the local server running: `npm run test:assets`, `npm run test:loading`, `n
 
 ## Deployment
 
-GitHub Pages serves the committed root files. Keep `index.html`, `.nojekyll`, the generated player, and all animation frames in their existing paths.
+GitHub Pages serves the committed root files. Keep `index.html`, `.nojekyll`, the generated player, and the current animation's `frames/hero-video/` paths intact.
 
 Vercel runs `npm run build:vercel` and publishes `dist/`. Its output must not be `public/`: that folder contains Production posters only. The staging script keeps development tools, documentation, originals, and dependencies out of the Vercel output.
 

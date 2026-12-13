@@ -101,7 +101,7 @@ for (const page of pages) {
   }
   if (page.active === 'home') {
     page.extra = '<link rel="stylesheet" href="hero.css"><script defer src="js/home-intro.js"></script><script defer src="js/hero.js"></script>';
-    const poster = '<picture><source media="(max-width:600px)" srcset="frames/mobile/frame_0001.jpg"><img src="frames/frame_0001.jpg" alt="A cinema camera overlooking Tower Bridge in London" width="1280" height="720" fetchpriority="high"></picture><canvas class="hero-canvas" aria-hidden="true"></canvas>';
+    const poster = '<picture><source media="(max-width:600px)" srcset="assets/images/hero-video-mobile.webp"><img src="assets/images/hero-video-1600.webp" alt="A cinema camera overlooking Tower Bridge in London" width="1600" height="900" fetchpriority="high"></picture><canvas class="hero-canvas" aria-hidden="true"></canvas>';
     page.body = '<div class="home-scroll">' + page.body
       .replace(image('','hero','Sculptural stone portal opening onto a golden Mediterranean horizon','',true), poster)
       .replace('</section><div class="manifesto-strip"', '<div class="hero-progress" aria-hidden="true"></div></section></div><div class="manifesto-strip"');
@@ -139,6 +139,7 @@ for (const page of pages) {
     .replaceAll('London · Doha · Beirut', require('./document-content.cjs').cities);
   html = require('./localization-markup.cjs')(html,page.base||'');
   html = require('./domain-routing.cjs').withDomains(html,page.file);
+  if (page.active === 'home') html = require('./home-video-hero.cjs')(html);
   fs.writeFileSync(path.join(root,page.file),html);
   console.log(`Wrote ${page.file}`);
 }

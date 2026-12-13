@@ -1,58 +1,72 @@
 ﻿# Homepage video scroll animation
 
-## Current three-photo sequence — 17 November 2026
+## Current video sequence - 13 December 2026
 
-The homepage now scrolls through London production, Qatar desert filming, and a Beirut
-seaside dinner. Sources: `home_hero_1_london.jpg`, `natgeo_qatar_desert.jpg`, and
-`home_hero_3_beirut.jpg` in `Client Photos - Review/`.
+The homepage plays the supplied five-second movie forward and backward with
+scrolling. The original centered headline, introduction and Our Story button stay
+over the image. There are no additional scrolling captions, counters or prompts.
 
-- Rebuild with `node scripts/build-client-hero-frames.cjs` (Sharp and FFmpeg required).
-- 145 desktop JPEGs at 1280 × 720 and 145 separately composed portrait JPEGs at 540 × 960.
-- Original portal frames are preserved in `_archive/client-photo-update-2026-11-17/frames/`.
-- A 12-second, 12-fps review MP4 is exported to
-  `Client Photos - Review/Hero Animation - London Qatar Beirut.mp4`.
-- This is photo animation: gentle 4.5% camera pushes with two soft dissolves. It does
-  not simulate moving water, people, or candle flames. The available Weave video service
-  requires linking the user's Figma account before generative video can be produced.
-- Phone framing is baked separately for each scene to preserve the camera/bridge,
-  desert crew, and Beirut rocks/table. Runtime and static phone posters use centered cover.
-- The existing 145-frame contract, bounded cache, loader, forward/reverse scroll,
-  reduced-motion, data-saving, and failed-frame fallbacks remain in place.
+- Assets: 120 desktop WebP frames at 1600 by 900, plus 120 portrait crops at
+  540 by 960, under `frames/hero-video/` and `frames/hero-video/mobile/`.
+- Posters: independent first-frame images in `assets/images/hero-video-1600.webp`
+  and `assets/images/hero-video-mobile.webp`.
+- Runtime: static HTML, CSS and JavaScript, with locally hosted Lenis, GSAP and
+  ScrollTrigger. No Node server, CDN or video processing is needed by visitors.
+- Layout: centered cover fills every viewport edge. Desktop scroll length is
+  300svh; phone scroll length is 260svh. Short windows allow the opening text to
+  scroll into view before the animation stage pins.
+- Loading: four compressed-frame requests at once, with at most 30 decoded
+  desktop images or 24 decoded phone images retained. The language picker can
+  reveal the page while the remaining sequence loads.
+- Fallbacks: reduced motion, data saving, missing canvas or a failed first frame
+  retain the independent poster. With JavaScript disabled, the original copy
+  remains in normal document flow. Missing later frames are skipped.
 
-## Historical portal animation
+The original MP4 and supplied instructions are preserved unchanged in
+`_archive/cleanup-2026-12-13/source/`. The local archive's `manifest.json` contains
+SHA-256 hashes for the originals and all superseded files. Archives are excluded
+from Git and deployments; back them up separately.
 
-The original portal notes below are retained for reference. The former 6-second footage
-describes that historical source. Its superseded extractor was removed in the
-18 November cleanup and remains recoverable in Git history.
+## Editing and rebuilding
 
-The golden portal moved toward the event space as visitors scrolled down and reversed when they scrolled up. Only the homepage used this effect.
+Edit the hero's markup in `scripts/home-video-hero.cjs` and the page authoring
+helpers, styling in `video-hero.css`, and scrolling/rendering in `js/hero.js`.
+Run `node scripts/render-pages.cjs --home-only` after markup changes. The sequence
+configuration lives in generated `data/hero-video.js`.
 
-- Source: the supplied `_archive/vid16.mp4`, 6.04 seconds, 1280 Ã— 720, 24 fps. Original preserved.
-- Assets: 145 JPG frames in `frames/`, plus 960px mobile renditions in `frames/mobile/`.
-- Runtime: plain HTML, CSS, and vanilla JavaScript. No framework, CDN, autoplay player, or audio.
-- Scroll length: `250svh` desktop and `215svh` mobile, including the visible hero height. Edit these values in `hero.css` to change the duration.
-- Motion: `js/hero.js` maps scrolling to frames, with easing of `.18`. A higher value follows scrolling more directly.
-- Memory: at most four image requests at once, with a bounded decoded-image cache and nearby-frame loading. Frames are requested as needed, rather than downloading the entire sequence upfront.
-- Fallbacks: the first frame is a normal image. Reduced motion, supported data-saving preferences, or unavailable canvas retain a static hero without the extra scrolling. No JavaScript also leaves normal document flow. Failure to load the initial animation frame disables the pinned sequence.
-- The landscape footage fills the viewport, so phones crop its sides. The crop is positioned at 60% to favor the portal and stage.
+`npm run prepare:hero` rebuilds frames, portrait crops, posters, the manifest and
+local motion libraries from the archived source. This optional authoring command
+needs Sharp, FFmpeg, GSAP and Lenis installed locally. On another machine, pass
+those sources explicitly with `node scripts/build-video-hero.cjs "path/to/source.mp4"`.
+The builder expects this five-second, 24-fps sequence and uses scene-specific
+portrait crops; adjust it when substituting another video. Ordinary builds use
+the committed assets and do not need the original video or authoring tools.
 
-## Changing it later
+English, French and Arabic entry remains in `scripts/home-intro-markup.cjs`,
+`js/home-intro.js` and `hero.css`. Selecting a language reveals the same page
+without navigation. Keep approved copy in the existing content and translation
+sources; see [translations](TRANSLATIONS.md).
 
-The homepage loading screen offers English, العربية, and Français before entry. The animation loads and decodes its opening frames behind this screen; choosing any language reveals the prepared homepage in the selected language without another request for the page. The picker remains until a choice is made, even after the first nine frames are ready. Visitors may enter while preparation continues. Reduced-motion and data-saving preferences keep the picker but use the static hero.
+## Preview and verification
 
-**Translations (5 October 2026):** English, professional French, and Modern Standard Arabic are functional across all ten pages. Choices are saved locally, internal navigation carries the language, and Arabic uses a right-to-left layout. See [TRANSLATIONS.md](TRANSLATIONS.md) for editing and rollback.
+Open the project with VS Code Live Server or run `npm run dev` and visit
+`http://127.0.0.1:4173/`. No application build is required for the homepage.
 
-The picker markup is in `scripts/home-intro-markup.cjs`, its behavior in `js/home-intro.js`, and its styles in `hero.css`. Run `node scripts/check-loading.cjs` against the local preview server to check language entry, background loading, readiness, slow/failing frames, keyboard access, responsive layout, and static/script-failure fallbacks.
+Run `npm run test:assets`, `npm run test:loading`, `npm run test:hero` and
+`npm run test:hero:preview` against the local server. Set `TEST_BASE_URL` to use
+an existing preview such as `http://127.0.0.1:5500/`. These checks cover all six
+pages' images, current frames, entry/fallback behavior, forward/reverse playback,
+centered persistent copy, short windows, phone sizes and the Our Story dialog.
+Generated screenshots stay in ignored `preview/`.
 
-Edit hero copy and links in `scripts/render-pages.cjs`, then run `node scripts/render-pages.cjs --home-only`. Generated markup lives in `index.html`. Appearance is in `hero.css`; behavior is in `js/hero.js`. Shared styles remain in `style.css`.
+`npm run build:vercel` stages the same static files in `dist/` for deployment.
+`npm run clean` removes only generated `dist/` and `preview/` output.
 
-To rebuild the current sequence, edit the source selection and run
-`node scripts/build-client-hero-frames.cjs` with Sharp and FFmpeg available. Update
-`count` in `js/hero.js` only if the frame count changes. Verify the first and last
-frames, crop, contrast, and file sizes after replacing imagery. The source photos
-and media tools are not required on the public website; both JPG folders are.
+## Previous animations
 
-Run `scripts/check-hero.cjs` with the installed Playwright path to verify forward and reverse playback, sticky positioning, mobile overflow, reduced motion, and the JavaScript-disabled poster. Screenshots are saved in `preview/hero-scroll-*.png`.
-
-This addition supersedes earlier handover or presentation statements that the homepage video-scroll sequence was deferred. The existing client PDF has not been regenerated.
-
+The former 290-JPG London/Qatar/dinner sequence, photo builder and previous
+animation guide are preserved in `_archive/cleanup-2026-12-13/legacy/`.
+Restore scripts to their original paths before running them. The complete prior
+implementation is also in Git commit `e3d3f73`. Original client photos and edited
+source images in `src/hero-images/` remain available. The earliest portal movie
+is preserved at `_archive/vid16.mp4`.

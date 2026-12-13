@@ -2,10 +2,11 @@ const {chromium}=require(process.env.PLAYWRIGHT_PATH||'playwright-core');
 const assert=require('node:assert/strict');
 (async()=>{
  const browser=await chromium.launch({headless:true,channel:'chrome'});
- const base='http://127.0.0.1:4173/';
+ const base=process.env.TEST_BASE_URL||'http://127.0.0.1:4173/';
  const errors=[];
  const newPage=async options=>{
   const page=await browser.newPage(options);
+  await require('./preview-test-utils.cjs')(page);
   page.on('pageerror',e=>errors.push(e.message));
   return page;
  };
@@ -27,8 +28,8 @@ const assert=require('node:assert/strict');
   // Hold later frames until after entry to verify loading behind the picker and homepage.
   let releaseFrames;
   const heldFrames=new Promise(resolve=>{releaseFrames=resolve;});
-  await page.route('**/frames/**/*.jpg',async route=>{
-   if(!route.request().url().endsWith('frame_0001.jpg'))await heldFrames;
+  await page.route('**/frames/hero-video/**/*.webp',async route=>{
+   if(!route.request().url().endsWith('frame_0001.webp'))await heldFrames;
    await route.continue().catch(()=>{});
   });
   await page.goto(base,{waitUntil:'domcontentloaded'});
@@ -36,7 +37,7 @@ const assert=require('node:assert/strict');
   assert.deepEqual(await page.locator('.intro-language').evaluateAll(buttons=>buttons.map(button=>button.dataset.language)),['en','fr','ar']);
   assert.equal(await page.locator('main').evaluate(el=>getComputedStyle(el).visibility),'hidden');
   await page.waitForFunction(()=>document.querySelector('.home-scroll').classList.contains('has-frame'));
-  assert(await page.locator('progress').evaluate(el=>el.value>0&&el.value<1),'Progress must reflect background preparation');
+  assert(await page.locator('.home-intro progress').evaluate(el=>el.value>0&&el.value<1),'Progress must reflect background preparation');
   await page.screenshot({path:'preview/home-loading-mobile.png'});
   await page.keyboard.press('Escape');
   assert.equal(await page.locator('.home-intro').evaluate(el=>el.open),true,'Escape must not skip language selection');
@@ -48,7 +49,7 @@ const assert=require('node:assert/strict');
   await enter(page,'en');
   releaseFrames();
   await page.waitForLoadState('networkidle');
-  assert(await page.evaluate(()=>performance.getEntriesByType('resource').some(r=>r.name.endsWith('frame_0009.jpg'))),'Animation requests continue after entry');
+  assert(await page.evaluate(()=>performance.getEntriesByType('resource').some(r=>r.name.endsWith('frame_0009.webp'))),'Animation requests continue after entry');
   await page.close();
   console.log('Mobile: languages, background preparation, early entry without reload, keyboard focus and continued loading passed');
 
@@ -79,17 +80,17 @@ const assert=require('node:assert/strict');
   console.log('Ready/repeat visits: picker persists; Arabic/French translate in place; desktop, narrow and landscape layouts passed');
 
   const failed=await newPage();
-  await failed.route('**/frames/**/*.jpg',route=>route.abort());
+  await failed.route('**/frames/hero-video/**/*.webp',route=>route.abort());
   await failed.goto(base);
   assert.equal(await failed.locator('.home-intro').evaluate(el=>el.open),true);
   assert.equal(await failed.locator('.home-scroll.is-active').count(),0);
   assert.equal(await failed.locator('.home-intro progress').isVisible(),false);
   await enter(failed,'fr');
-  assert(await failed.locator('.hero-media img').evaluate(img=>img.naturalWidth>0),'Independent poster must survive failed JPG frames');
+  assert(await failed.locator('.hero-media img').evaluate(img=>img.naturalWidth>0),'Independent poster must survive failed WebP frames');
   await failed.close();
 
   const stalled=await newPage();
-  await stalled.route('**/frames/**/*.jpg',()=>{});
+  await stalled.route('**/frames/hero-video/**/*.webp',()=>{});
   await stalled.goto(base,{waitUntil:'domcontentloaded'});
   await stalled.waitForTimeout(2800);
   assert.equal(await stalled.locator('.home-intro').evaluate(el=>el.open),true);
@@ -101,7 +102,7 @@ const assert=require('node:assert/strict');
    const accessible=await newPage(preference==='reducedMotion'?{reducedMotion:'reduce'}:{});
    if(preference==='saveData')await accessible.addInitScript(()=>Object.defineProperty(navigator,'connection',{value:{saveData:true},configurable:true}));
    let frames=0;
-   accessible.on('request',r=>{if(/frame_\d+\.jpg/.test(r.url()))frames++;});
+   accessible.on('request',r=>{if(/frame_\d+\.webp/.test(r.url()))frames++;});
    await accessible.goto(base);
    assert.equal(await accessible.locator('.home-intro').evaluate(el=>el.open),true);
    assert.equal(await accessible.locator('.home-intro progress').isVisible(),false);

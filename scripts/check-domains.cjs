@@ -68,7 +68,7 @@ async function checkStaticRoutes() {
       assert(locations.every(url => new URL(url).origin === canonicalOrigin(domain)), host + ' cross-host sitemap');
       assert(robots.body.includes('Sitemap: ' + canonicalOrigin(domain) + '/sitemap.xml'));
       assert.equal((await get(host, '/not-a-real-page/')).status, 404, 'Unknown paths must not silently become a homepage');
-      for (const asset of ['/style.css', '/data/domains.js', '/js/i18n.js', '/js/generated/otium-video-player.js', '/assets/fonts/dm-sans-normal-latin.woff2', '/frames/frame_0145.jpg', '/frames/mobile/frame_0145.jpg']) {
+      for (const asset of ['/style.css', '/data/domains.js', '/js/i18n.js', '/js/generated/otium-video-player.js', '/assets/fonts/dm-sans-normal-latin.woff2', '/frames/hero-video/frame_0120.webp', '/frames/hero-video/mobile/frame_0120.webp']) {
         assert.equal(rewrite(host, asset), asset);
         assert.equal((await get(host, asset)).status, 200, host + asset);
       }

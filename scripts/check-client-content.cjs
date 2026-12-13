@@ -48,6 +48,7 @@ console.log('All generated page strings have French and Arabic translations.');
     for (const [language,expected] of [['en',en],['fr',fr],['ar',ar]]) {
       const context = await browser.newContext({reducedMotion:'reduce',viewport:{width:1440,height:1000}});
       const page = await context.newPage();
+      await require('./preview-test-utils.cjs')(page);
       page.on('pageerror',error=>errors.push(language+': '+error.message));
       async function checkParagraphs(ids,container,label) {
         for (const id of ids) {

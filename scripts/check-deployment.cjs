@@ -33,7 +33,7 @@ const sites = process.argv[2] ? [process.argv[2]] : [domains.group.origin + '/',
       const image = page.locator('.portfolio-poster img').first();
       await image.scrollIntoViewIfNeeded();
       await image.evaluate(img => img.decode());
-      for (const route of ['about/', 'contact/', 'divisions/', 'events/', 'js/generated/otium-video-player.js', 'frames/frame_0145.jpg', 'frames/mobile/frame_0145.jpg']) {
+      for (const route of ['about/', 'contact/', 'divisions/', 'events/', 'js/generated/otium-video-player.js', 'frames/hero-video/frame_0120.webp', 'frames/hero-video/mobile/frame_0120.webp']) {
         const response = await context.request.get(base + route);
         assert.equal(response.status(), 200, base + route);
         await response.dispose();

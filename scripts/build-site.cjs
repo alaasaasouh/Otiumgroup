@@ -12,10 +12,10 @@ fs.rmSync(output, { recursive: true, force: true });
 fs.mkdirSync(output, { recursive: true });
 
 const entries = [
-  'index.html', 'style.css', 'brand.css', 'hero.css', 'production.css', 'portfolio.css', 'i18n.css',
+  'index.html', 'style.css', 'brand.css', 'hero.css', 'video-hero.css', 'production.css', 'portfolio.css', 'i18n.css',
   'robots.txt', 'sitemap.xml', 'seo',
   'about', 'contact', 'divisions', 'events',
-  'production', 'assets', 'data', 'frames', 'js', 'public'
+  'production', 'assets', 'data', 'frames/hero-video', 'js', 'public'
 ];
 for (const entry of entries) {
   fs.cpSync(path.join(root, entry), path.join(output, entry), { recursive: true });

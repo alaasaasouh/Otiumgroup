@@ -1,5 +1,21 @@
 # Website change log
 
+## 13 December 2026 - Full-width scroll video hero and cleanup
+
+- Replaced the photo sequence with the supplied movie, using 120 desktop and
+  120 portrait WebP frames, independent posters and locally hosted motion libraries.
+- Kept the original centered headline, introduction and Our Story button over
+  the entire animation, with no extra scrolling captions, counters or prompts.
+- Filled the viewport without borders across desktop, ultrawide and mobile
+  screens; preserved short-window scrolling, static fallbacks and Live Server support.
+- Archived the unchanged MP4, supplied instructions, 290 superseded JPG frames,
+  old photo builder and temporary inspection output with a local hash manifest.
+- Updated the authoring and deployment checks to use the current WebP sequence.
+  The prior implementation remains recoverable from Git commit `e3d3f73`.
+- Validation passed: production build, all six pages' images and 240 animation
+  frames, six responsive Live Server cases in three languages, full-width canvas
+  checks through 3440 pixels, and all 295 archive hashes.
+
 ## 2 December 2026 - Correct name to Otium Group International
 
 - Applied the corrected word order to all six pages, English/French brand strings,
